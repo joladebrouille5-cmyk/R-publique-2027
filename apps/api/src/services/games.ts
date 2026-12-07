@@ -1,5 +1,10 @@
 import { randomBytes } from 'node:crypto';
-import { createGame, GameCreationError } from '@r2027/engine';
+import {
+  createGame,
+  GameCreationError,
+  simulatePrecampaign,
+  type TerritorialBaseline,
+} from '@r2027/engine';
 import { CURRENT_RULESET_KEY, getRuleset } from '@r2027/rulesets';
 import { snapshotState } from '@r2027/save-engine';
 import {
@@ -12,6 +17,8 @@ import {
   type GameDetail,
   type GameState,
   type GameSummary,
+  type PrecampaignSummary,
+  type Ruleset,
 } from '@r2027/shared';
 import type { z } from 'zod';
 import type { Database } from '../db';
@@ -44,6 +51,7 @@ export async function createNewGame(
   userId: string,
   request: CreateGameBody,
   now: Date = new Date(),
+  territoryFor?: (ruleset: Ruleset) => TerritorialBaseline,
 ): Promise<GameDetail> {
   // Phase 20 : défi du jour (paramètres imposés), graine réservée, contenus verrouillés.
   const ruleset = getRuleset(CURRENT_RULESET_KEY);
@@ -81,6 +89,16 @@ export async function createNewGame(
     if (error instanceof GameCreationError) throw new HttpError(422, error.code, error.message);
     throw error;
   }
+  // Phase 27 : Sprint final, pré-campagne menée par l'équipe jusqu'au début du sprint.
+  let precampagne: PrecampaignSummary | null = null;
+  if (initial.player.format === 'sprint') {
+    const simulated = simulatePrecampaign(initial, {
+      ruleset,
+      ...(territoryFor ? { territory: territoryFor(ruleset) } : {}),
+    });
+    initial = simulated.state;
+    precampagne = simulated.summary;
+  }
   const { state, stateHash } = snapshotState(initial);
 
   const game = await db.$transaction(async (tx) => {
@@ -115,6 +133,16 @@ export async function createNewGame(
         },
       },
     });
+    if (precampagne)
+      await tx.gameEvent.create({
+        data: {
+          gameId: created.id,
+          week: state.meta.week,
+          type: 'precampagne_simulee',
+          nature: 'simule',
+          payload: precampagne,
+        },
+      });
     return created;
   });
   return toGameDetail({ game, state, stateHash });

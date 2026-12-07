@@ -10,6 +10,7 @@ import {
   playDebate,
   playerSupportProspects,
   SAVE_SCHEMA_VERSION,
+  simulatePrecampaign,
   type AdvanceResult,
 } from '@r2027/engine';
 import { CURRENT_RULESET_KEY, getRuleset, UnknownRulesetError } from '@r2027/rulesets';
@@ -51,6 +52,7 @@ import {
   type ApiError,
   type GameDetail,
   type GameState,
+  type PrecampaignSummary,
   type GameSummary,
   type HealthResponse,
   type HistoricalStatus,
@@ -548,6 +550,16 @@ export class LocalApi {
       if (error instanceof GameCreationError) throw new HttpError(422, error.code, error.message);
       throw error;
     }
+    // Phase 27 : Sprint final, pré-campagne menée par l'équipe (même règle que l'API).
+    let precampagne: PrecampaignSummary | null = null;
+    if (initial.player.format === 'sprint') {
+      const simulated = simulatePrecampaign(initial, {
+        ruleset,
+        territory: await this.geo.baselineFor(ruleset),
+      });
+      initial = simulated.state;
+      precampagne = simulated.summary;
+    }
     const { state, stateHash } = snapshotState(initial);
     const now = this.timestamp();
     const row: GameRow = {
@@ -576,6 +588,9 @@ export class LocalApi {
           ? candidateForJournal(state.actors[state.player.actorId]!.candidate)
           : null,
       }),
+      ...(precampagne
+        ? [this.event(row.id, state.meta.week, 'precampagne_simulee', 'simule', precampagne)]
+        : []),
     ]);
     return this.detail(row, state, stateHash);
   }

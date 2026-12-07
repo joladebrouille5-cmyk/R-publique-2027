@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { IDBFactory } from 'fake-indexeddb';
-import { advanceWeek, SAVE_SCHEMA_VERSION } from '@r2027/engine';
+import { advanceWeek, createGame, SAVE_SCHEMA_VERSION, simulatePrecampaign } from '@r2027/engine';
 import { CURRENT_RULESET_KEY, getRuleset } from '@r2027/rulesets';
 import { buildExport, hashState, loadStoredState } from '@r2027/save-engine';
 import {
@@ -175,6 +175,54 @@ describe('serveur local : parties et progression', () => {
         await call(api, 'POST', '/api/games', { name: 'x', mode: 'observateur', format: 'eclair' }),
       ),
     ).toBe('requete_invalide');
+  });
+
+  it('crée un Sprint final : pré-campagne de l’équipe comme le moteur, date imposée (phase 27)', async () => {
+    const api = server();
+    const game = await newGame(api, { format: 'sprint', seed: 'sprint-local' });
+    expect(game.state.meta.date).toBe('2027-02-15');
+    expect(game.state.player.format).toBe('sprint');
+    const ruleset = getRuleset(CURRENT_RULESET_KEY);
+    const expected = simulatePrecampaign(
+      createGame(
+        {
+          seed: 'sprint-local',
+          mode: 'candidat_personnalise',
+          difficulty: 'standard',
+          candidate: { ...candidate, parcours: '', profilId: null, photo: null },
+          format: 'sprint',
+        },
+        ruleset,
+      ),
+      { ruleset, territory: await geo.baselineFor(ruleset) },
+    );
+    expect(game.stateHash).toBe(hashState(expected.state));
+    const journal = JournalPageSchema.parse(
+      (await call(api, 'GET', `/api/games/${game.id}/journal?limit=10`)).body,
+    );
+    const precampagne = journal.entries.filter((e) => e.type === 'precampagne_simulee');
+    expect(precampagne).toHaveLength(1);
+    expect(precampagne[0]!.details).toEqual(expected.summary);
+    // Même refus que l'API : la date du sprint ne se choisit pas.
+    const refused = await call(api, 'POST', '/api/games', {
+      name: 'x',
+      mode: 'candidat_personnalise',
+      candidate,
+      format: 'sprint',
+      startDate: '2026-10-05',
+    });
+    expect(refused.status).toBe(422);
+    expect(error(refused)).toBe('date_imposee');
+    // Un export réimporté ne rejoue pas la pré-campagne.
+    const exported = await call(api, 'GET', `/api/games/${game.id}/export`);
+    const imported = GameDetailSchema.parse(
+      (await call(api, 'POST', '/api/games/import', exported.body)).body,
+    );
+    expect(imported.stateHash).toBe(game.stateHash);
+    const importedJournal = JournalPageSchema.parse(
+      (await call(api, 'GET', `/api/games/${imported.id}/journal?limit=10`)).body,
+    );
+    expect(importedJournal.entries.some((e) => e.type === 'precampagne_simulee')).toBe(false);
   });
 
   it('crée une partie avec une orientation stratégique (phase 15), mêmes refus que l’API', async () => {

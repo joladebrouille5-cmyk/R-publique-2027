@@ -4,6 +4,7 @@ import {
   GameDetailSchema,
   GameSummarySchema,
   HealthResponseSchema,
+  JournalPageSchema,
   SaveSummarySchema,
   type GameDetail,
   type GameState,
@@ -185,6 +186,36 @@ describe('création de partie', () => {
     const refused = await client.post('/api/games', { ...newGame, difficulty: 'impossible' });
     expect(refused.statusCode).toBe(400);
     expect(refused.json()).toMatchObject({ error: { code: 'requete_invalide' } });
+  });
+
+  it('crée un Sprint final : pré-campagne journalisée une fois, date imposée (phase 27)', async () => {
+    const client = new Client(app);
+    const started = Date.now();
+    const sprint = await createGame(client, { ...newGame, format: 'sprint' });
+    const duration = Date.now() - started;
+    expect(sprint.state.player.format).toBe('sprint');
+    expect(sprint.state.meta.date).toBe('2027-02-15');
+    expect(sprint.week).toBe(20);
+    expect(sprint.stateHash).toBe(hashState(sprint.state));
+    // Création en moins de cinq secondes (20 semaines simulées ; ordre de grandeur mesuré).
+    expect(duration).toBeLessThan(5_000);
+    const journal = JournalPageSchema.parse(
+      (await client.get(`/api/games/${sprint.id}/journal?limit=10`)).json(),
+    );
+    const precampagne = journal.entries.filter((e) => e.type === 'precampagne_simulee');
+    expect(precampagne).toHaveLength(1);
+    expect(precampagne[0]).toMatchObject({ nature: 'simule', week: 20 });
+    expect(precampagne[0]!.details).toMatchObject({ semaines: 20 });
+    // Même graine, même partie (déterminisme de bout en bout).
+    const again = await createGame(client, { ...newGame, format: 'sprint' });
+    expect(again.stateHash).toBe(sprint.stateHash);
+    const refused = await client.post('/api/games', {
+      ...newGame,
+      format: 'sprint',
+      startDate: '2026-10-05',
+    });
+    expect(refused.statusCode).toBe(422);
+    expect(refused.json()).toMatchObject({ error: { code: 'date_imposee' } });
   });
 
   it('crée une partie au format court ; refuse un format inconnu (phase 20)', async () => {

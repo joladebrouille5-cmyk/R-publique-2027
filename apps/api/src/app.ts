@@ -201,7 +201,7 @@ export async function buildApp({
 
   app.post('/api/games', writeLimit, async (request, reply) => {
     const body = CreateGameRequestSchema.parse(request.body);
-    const game = await createNewGame(db, await userOf(request, reply), body, clock());
+    const game = await createNewGame(db, await userOf(request, reply), body, clock(), territoryFor);
     return reply.code(201).send(game);
   });
 

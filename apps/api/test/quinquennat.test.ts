@@ -1,4 +1,4 @@
-import { advanceWeek, openQuinquennat, PLAYER_ACTOR_ID } from '@r2027/engine';
+import { advanceWeek, openQuinquennat, PLAYER_ACTOR_ID, SAVE_SCHEMA_VERSION } from '@r2027/engine';
 import { CURRENT_RULESET_KEY, getRuleset } from '@r2027/rulesets';
 import { hashState } from '@r2027/save-engine';
 import {
@@ -395,7 +395,7 @@ describe('présidentielle suivante : candidature du joueur (phase 23)', () => {
     expect(opened.meta).toMatchObject({
       phase: 'campagne',
       date: '2031-09-29',
-      saveSchemaVersion: 26,
+      saveSchemaVersion: SAVE_SCHEMA_VERSION,
     });
     expect(opened.succession).toMatchObject({ annee: 2032, choixJoueur: successor.id });
     expect(opened.player.actorId).not.toBe(PLAYER_ACTOR_ID);
