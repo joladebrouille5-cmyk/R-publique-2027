@@ -176,3 +176,5 @@ export {
   sessionOf,
   tallyVote,
 } from './presidency/parliament';
+export { teamPlan } from './ai/team';
+export { simulatePrecampaign } from './campaign/sprint';

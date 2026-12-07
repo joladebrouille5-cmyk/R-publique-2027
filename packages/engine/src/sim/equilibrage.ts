@@ -8,7 +8,7 @@ import {
   type Position,
   type Ruleset,
 } from '@r2027/shared';
-import { planOpponentActions } from '../ai/opponents';
+import { teamPlan } from '../ai/team';
 import { departements, presentationWindow } from '../campaign/parrainages';
 import { advanceWeek } from '../core/advanceWeek';
 import { createGame, PLAYER_ACTOR_ID } from '../core/createGame';
@@ -91,16 +91,8 @@ export function playerPlan(
       { actionId: 'interview', cible: 'france-inter' },
     ];
   }
-  // Joueur IA : le joueur cloné en adversaire équilibré, son plan gardé.
-  const copy = JSON.parse(JSON.stringify(state)) as GameState;
-  const clone = copy.actors[PLAYER_ACTOR_ID]!;
-  clone.kind = 'adversaire';
-  clone.style = 'equilibre';
-  clone.toleranceRisque = 0.4;
-  clone.objectif = 'victoire';
-  return (
-    planOpponentActions(copy, ruleset).find((p) => p.actorId === PLAYER_ACTOR_ID)?.planned ?? []
-  );
+  // Joueur IA : le plan de l'équipe (phase 27), le joueur cloné en adversaire équilibré.
+  return teamPlan(state, ruleset);
 }
 
 /** Joue une partie en format court jusqu'au soir du second tour. */

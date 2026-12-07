@@ -46,12 +46,13 @@ export function concludeRound(
       }
     }
     state.pendingDecisions = state.pendingDecisions.filter((d) => d.kind !== 'consigne');
-    // Format court (phase 20) : la partie s'arrête au soir de l'élection, sans quinquennat.
-    if (state.player.format === 'court') {
+    // Formats court (phase 20) et Sprint final (phase 27) : la partie s'arrête au soir de
+    // l'élection, sans quinquennat.
+    if (state.player.format === 'court' || state.player.format === 'sprint') {
       const winner = state.actors[result.winner]!;
       state.calendar = {
         blockedBy: 'fin-de-partie',
-        blockedMessage: `Partie terminée (format court) : ${candidateName(winner.candidate)} est élu(e) président(e) de la République au ${result.round === 1 ? 'premier' : 'second'} tour. Revivez la soirée électorale ou commencez une nouvelle partie.`,
+        blockedMessage: `Partie terminée (${state.player.format === 'sprint' ? 'Sprint final' : 'format court'}) : ${candidateName(winner.candidate)} est élu(e) président(e) de la République au ${result.round === 1 ? 'premier' : 'second'} tour. Revivez la soirée électorale ou commencez une nouvelle partie.`,
       };
       return { phaseChange: { from, to: state.meta.phase }, events };
     }

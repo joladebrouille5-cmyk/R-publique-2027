@@ -65,7 +65,8 @@ export class GameCreationError extends Error {
       | 'scenario_inconnu'
       | 'orientation_inconnue'
       | 'orientation_sans_candidat'
-      | 'depart_sans_personnalites',
+      | 'depart_sans_personnalites'
+      | 'date_imposee',
     message: string,
   ) {
     super(message);
@@ -397,6 +398,14 @@ export function createGame(input: CreateGameInput, ruleset: Ruleset): GameState 
     input.mode === 'candidat_reel' ? findPersonality(ruleset, input.personnaliteId!) : null;
   const adversaires: OpponentSet = input.adversaires ?? 'fictifs';
 
+  // Sprint final (phase 27) : la campagne part du départ standard, la pré-campagne est simulée
+  // jusqu'au début du sprint du jeu de règles ; la date ne se choisit pas.
+  if (input.format === 'sprint' && input.startDate !== undefined) {
+    throw new GameCreationError(
+      'date_imposee',
+      'Le Sprint final commence à la date fixée par le jeu : la date de départ ne se choisit pas.',
+    );
+  }
   const startDate = input.startDate ?? DEFAULT_START_DATE;
   const civil = parseIsoDate(startDate);
   if (!civil) {
