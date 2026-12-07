@@ -3,6 +3,7 @@ import {
   candidateName,
   FAMILLE_LABELS,
   isOptionalDecision,
+  sprintWeekNumber,
   MAX_FAST_FORWARD_WEEKS,
   programmeEffect,
   suggestedProgramme,
@@ -536,6 +537,7 @@ export function Plateau() {
           ruleset={data}
           shapes={shapes}
           rapide={sprintMode}
+          {...(sprintMode && data ? { semaine: sprintWeekNumber(data, week.debrief.date) } : {})}
           onDone={() => week.setDebrief(null)}
         />
       )}
@@ -829,7 +831,7 @@ export function Plateau() {
                 'Résolution de la semaine…'
               ) : (
                 <>
-                  Jouer la semaine {game.week}
+                  Jouer la semaine {counter?.numero ?? game.week}
                   <Play aria-hidden="true" className="size-5 fill-current" />
                 </>
               )}

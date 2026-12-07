@@ -258,6 +258,7 @@ export function Verdict({
   achievement = () => null,
   shapes = null,
   rapide = false,
+  semaine,
   onDone,
 }: {
   report: WeeklyReport;
@@ -272,6 +273,8 @@ export function Verdict({
   shapes?: readonly BoardShape[] | null;
   /** Rythme rapide (Sprint final, phase 27) : tout le verdict d'un coup, sans cartes retournées une à une. */
   rapide?: boolean;
+  /** Numéro de semaine affiché (Sprint final : semaine du sprint) ; par défaut, celle du bilan. */
+  semaine?: number;
   onDone: () => void;
 }) {
   const onClose = onDone;
@@ -381,7 +384,7 @@ export function Verdict({
       >
         <header className="shrink-0 px-4 pt-[calc(1rem+var(--sat))] pb-2 text-center sm:px-6 sm:pt-6">
           <p className="font-display text-base font-extrabold text-craie-2">
-            Semaine {report.week}
+            Semaine {semaine ?? report.week}
             <span className="ml-2 font-sans text-xs font-semibold">
               du {formatGameDate(report.date)}
             </span>
@@ -390,7 +393,7 @@ export function Verdict({
             id={titleId}
             className="font-display text-[2.75rem] leading-none font-extrabold text-or [text-shadow:0_3px_0_var(--color-or-ombre)] sm:text-6xl"
           >
-            <span className="sr-only">Verdict de la semaine {report.week}</span>
+            <span className="sr-only">Verdict de la semaine {semaine ?? report.week}</span>
             <span aria-hidden="true">Le verdict</span>
           </h2>
         </header>

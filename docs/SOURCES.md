@@ -802,6 +802,14 @@ Demande de l'utilisateur du 11/11/2026 : rendu « ultra réaliste » des scènes
 - **ambientCG** (ambientcg.com, CC0) : autorisé par l'utilisateur, mais ses téléchargements passent par un autre hôte (`acg-download.struffelproductions.com`), non autorisé dans cet environnement : **aucun actif d'ambientCG n'est utilisé**.
 - **Modèles 3D** : aucun n'est emprunté (Poly Haven n'a ni hémicycle, ni pupitre, ni personnage ; ses sièges sont trop lourds pour 577 exemplaires sur un téléphone). Salles, plateau et foules restent construits par le jeu.
 
+## 8 septdecies. Sprint final (phase 27)
+
+Demande de l'utilisateur (07/12/2026) : une partie jouable en 10 à 15 minutes. Jeu de règles 25.0.0, bloc `sprint`, statut `hypothese`. **Aucune donnée officielle nouvelle.**
+
+- **Début du sprint, lundi 15 février 2027** : paramètre de jeu, choisi comme lundi de la neuvième semaine avant le premier tour (18 avril 2027, date annoncée, §4), avant la clôture des présentations (12 mars 2027, déduite au §4) et le grand débat ; ce n'est pas une échéance officielle.
+- **Pré-campagne** : simulée par le moteur, le candidat du joueur y est mené par le planificateur des adversaires (mêmes règles, même difficulté) ; son bilan est présenté comme « Simulation du jeu ».
+- **Semaines jouées** : 12 au plus (11 avec le calendrier actuel), jusqu'au soir du second tour.
+
 ## 9. Points restant non vérifiés
 
 1. Texte exact, sur Légifrance, de la loi n° 62-1292 (parrainages, financement) et de l'article L. 52-11.

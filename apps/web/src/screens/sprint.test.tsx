@@ -124,6 +124,7 @@ describe('Sprint final : plateau', () => {
     });
     expect(screen.getByText('Sprint final', { selector: 'p' })).toBeInTheDocument();
     expect(screen.getByText(/^Semaine 1/)).toHaveTextContent('Semaine 1 / 11');
+    expect(screen.getByRole('button', { name: 'Jouer la semaine 1' })).toBeInTheDocument();
     expect(card).toHaveTextContent('Simulation du jeu');
     await within(card).findByText('Semaines menées');
     const value = (term: string) =>
@@ -188,13 +189,19 @@ describe('Sprint final : verdict rapide', () => {
       );
       render(
         <MemoryRouter>
-          <Verdict report={report} state={state} gameId="partie" rapide onDone={() => undefined} />
+          <Verdict
+            report={report}
+            state={state}
+            gameId="partie"
+            rapide
+            semaine={1}
+            onDone={() => undefined}
+          />
         </MemoryRouter>,
       );
       act(() => undefined);
-      expect(
-        screen.getByRole('dialog', { name: `Verdict de la semaine ${report.week}` }),
-      ).toBeVisible();
+      expect(screen.getByRole('dialog', { name: 'Verdict de la semaine 1' })).toBeVisible();
+      expect(report.week).toBe(START.meta.week);
       expect(screen.queryByRole('button', { name: 'Tout afficher' })).toBeNull();
     } finally {
       vi.useRealTimers();
