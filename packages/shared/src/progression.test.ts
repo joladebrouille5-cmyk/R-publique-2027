@@ -24,7 +24,7 @@ const RULES: ProgressionRules = {
   deblocages: [
     { id: 'niveau-legende', libelle: 'Niveau Légende', difficulte: 'legende', victoires: 1 },
   ],
-  defi: { difficulte: 'standard', format: 'court', scenarioId: 'standard' },
+  defi: { difficulte: 'standard', format: 'court', formatsAnterieurs: [], scenarioId: 'standard' },
 };
 
 const round = (
@@ -123,6 +123,35 @@ describe('progression entre les parties (phase 20)', () => {
     expect(
       computeProgression([tricked], { progression: RULES }, '2026-11-03').defi.tentatives,
     ).toBe(0);
+  });
+
+  it('compte encore les défis joués dans un format antérieur du défi (phase 27)', () => {
+    const sprintRules: ProgressionRules = {
+      ...RULES,
+      defi: { ...RULES.defi, format: 'sprint', formatsAnterieurs: ['court'] },
+    };
+    const before = game({
+      seed: 'defi-2026-11-03',
+      format: 'court',
+      t1: round({ joueur: 1, adv: 9 }, ['adv']),
+    });
+    const sprint = game({
+      seed: 'defi-2026-12-07',
+      format: 'sprint',
+      t1: round({ joueur: 2, adv: 8 }, ['adv']),
+    });
+    const complet = game({
+      seed: 'defi-2026-12-07',
+      format: 'complet',
+      t1: round({ joueur: 2, adv: 8 }, ['adv']),
+    });
+    const p = computeProgression(
+      [before, sprint, complet],
+      { progression: sprintRules },
+      '2026-12-07',
+    );
+    expect(p.points).toBe(3 * 10 + 3 * 20 + 2 * 5);
+    expect(p.defi).toMatchObject({ format: 'sprint', tentatives: 1, meilleurScore: 0.2 });
   });
 
   it('impose les paramètres du défi, réserve sa graine et refuse un contenu verrouillé', () => {

@@ -1,0 +1,7046 @@
+{
+  "description": "État réel produit par le moteur de la phase 26 (commit 1e98ca9, moteur 0.26.0, presidentielle-2027@24.0.0, format 26) : graine « phase-26-p27 », candidate personnalisée Claire Fontaine, format court, adversaires fictifs, six semaines de campagne (un meeting par semaine, décisions par défaut).",
+  "state": {
+    "meta": {
+      "seed": "phase-26-p27",
+      "week": 6,
+      "date": "2026-11-09",
+      "startDate": "2026-09-28",
+      "phase": "campagne",
+      "difficulty": "standard",
+      "engineVersion": "0.26.0",
+      "rulesetVersion": "presidentielle-2027@24.0.0",
+      "saveSchemaVersion": 26
+    },
+    "player": {
+      "mode": "candidat_personnalise",
+      "actorId": "joueur",
+      "adversaires": "fictifs",
+      "orientation": null,
+      "format": "court",
+      "depart": "equitable"
+    },
+    "actors": {
+      "adv-etincelle": {
+        "id": "adv-etincelle",
+        "kind": "adversaire",
+        "label": "Campagne de Bastien Roudier",
+        "candidate": {
+          "prenom": "Bastien",
+          "nom": "Roudier",
+          "parti": "Étincelle",
+          "positionnement": {
+            "economie": -90,
+            "societe": -40
+          },
+          "parcours": "Personnage fictif. Ancien syndicaliste dans l'industrie automobile.",
+          "nature": "fictif",
+          "profilId": null,
+          "personnaliteId": null,
+          "photo": null
+        },
+        "style": "offensif",
+        "toleranceRisque": 0.7,
+        "resources": {
+          "jeunesse": 2210,
+          "dynamique": 156,
+          "budgetCentimes": 64000000,
+          "militants": 559,
+          "notoriete": 2574,
+          "popularite": 2550,
+          "tempsHeures": 64
+        },
+        "status": "candidat",
+        "history": {
+          "popularite": [
+            2200,
+            2321,
+            2433,
+            2461,
+            2488,
+            2514,
+            2550
+          ]
+        },
+        "equipe": 0.35,
+        "implantation": [
+          "11",
+          "32"
+        ],
+        "objectif": "visibilite",
+        "programme": {
+          "propositions": [
+            "eco-investissement-public",
+            "emploi-garantie-emploi",
+            "pa-hausse-smic",
+            "ret-age-60",
+            "log-encadrement-loyers",
+            "sante-recrutement-hopital",
+            "inst-referendum-initiative-citoyenne",
+            "immi-regularisation-travail"
+          ],
+          "revirements": 0
+        },
+        "parrainages": {
+          "promesses": {
+            "10": 1,
+            "12": 1,
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1,
+            "21": 1,
+            "22": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "28": 1,
+            "33": 1,
+            "37": 1,
+            "38": 1,
+            "41": 1,
+            "42": 1,
+            "43": 1,
+            "45": 1,
+            "47": 1,
+            "50": 1,
+            "51": 1,
+            "54": 1,
+            "59": 53,
+            "60": 47,
+            "62": 51,
+            "63": 1,
+            "65": 1,
+            "68": 1,
+            "72": 1,
+            "73": 1,
+            "74": 1,
+            "77": 60,
+            "78": 30,
+            "79": 1,
+            "80": 51,
+            "86": 1,
+            "88": 1,
+            "89": 1,
+            "91": 17,
+            "92": 1,
+            "93": 1,
+            "94": 2,
+            "95": 3,
+            "02": 45,
+            "01": 1,
+            "03": 1,
+            "07": 1
+          },
+          "intentions": {
+            "11": 1,
+            "21": 1,
+            "23": 1,
+            "27": 1,
+            "29": 1,
+            "30": 1,
+            "31": 1,
+            "32": 1,
+            "34": 1,
+            "35": 1,
+            "39": 1,
+            "40": 1,
+            "52": 1,
+            "55": 1,
+            "57": 2,
+            "58": 1,
+            "59": 38,
+            "60": 25,
+            "61": 1,
+            "62": 30,
+            "67": 1,
+            "69": 1,
+            "70": 1,
+            "71": 1,
+            "76": 1,
+            "77": 22,
+            "78": 11,
+            "80": 16,
+            "81": 1,
+            "85": 1,
+            "91": 5,
+            "95": 3,
+            "02": 33,
+            "09": 1,
+            "08": 1
+          },
+          "recues": {},
+          "validees": {},
+          "invalides": {}
+        },
+        "finances": {
+          "recettes": {
+            "parti": 64000000,
+            "apportPersonnel": 16000000,
+            "dons": 0,
+            "emprunts": 0,
+            "avance": 0,
+            "autres": 0
+          },
+          "depenses": 16000000,
+          "donateurs": 0,
+          "refus": {
+            "nombre": 0,
+            "montantCentimes": 0,
+            "derniers": []
+          },
+          "emprunts": [],
+          "depassement": null,
+          "remboursementPrevisionnel": null
+        },
+        "preparationDebat": 0,
+        "strategie": {
+          "priorite": "parrainages",
+          "motif": "Environ 339 présentations en vue dans 75 départements : il en faut 500 de 30 départements avant le vendredi 12 mars 2027.",
+          "semaine": 5
+        }
+      },
+      "adv-aurore": {
+        "id": "adv-aurore",
+        "kind": "adversaire",
+        "label": "Campagne de Élise Marchetti",
+        "candidate": {
+          "prenom": "Élise",
+          "nom": "Marchetti",
+          "parti": "Aurore",
+          "positionnement": {
+            "economie": -65,
+            "societe": -45
+          },
+          "parcours": "Personnage fictif. Ancienne députée, tribune remarquée sur les services publics.",
+          "nature": "fictif",
+          "profilId": null,
+          "personnaliteId": null,
+          "photo": null
+        },
+        "style": "offensif",
+        "toleranceRisque": 0.6,
+        "resources": {
+          "jeunesse": 2820,
+          "dynamique": 744,
+          "budgetCentimes": 382000000,
+          "militants": 1412,
+          "notoriete": 4883,
+          "popularite": 3127,
+          "tempsHeures": 64
+        },
+        "status": "candidat",
+        "history": {
+          "popularite": [
+            3000,
+            3074,
+            3070,
+            3066,
+            3063,
+            3060,
+            3127
+          ]
+        },
+        "equipe": 0.55,
+        "implantation": [
+          "11",
+          "93",
+          "76"
+        ],
+        "objectif": "qualification",
+        "programme": {
+          "propositions": [
+            "eco-investissement-public",
+            "pa-hausse-smic",
+            "ret-age-60",
+            "log-encadrement-loyers",
+            "sante-recrutement-hopital",
+            "inst-proportionnelle",
+            "env-renovation-thermique",
+            "edu-revalorisation-enseignants",
+            "immi-regularisation-travail"
+          ],
+          "revirements": 0
+        },
+        "parrainages": {
+          "promesses": {
+            "10": 1,
+            "11": 30,
+            "12": 24,
+            "13": 2,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "19": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "25": 1,
+            "26": 2,
+            "27": 2,
+            "28": 1,
+            "30": 38,
+            "31": 45,
+            "32": 61,
+            "33": 1,
+            "34": 35,
+            "35": 1,
+            "36": 1,
+            "37": 1,
+            "38": 1,
+            "39": 1,
+            "40": 1,
+            "45": 1,
+            "46": 5,
+            "48": 2,
+            "49": 1,
+            "51": 1,
+            "54": 1,
+            "56": 1,
+            "57": 1,
+            "59": 3,
+            "60": 1,
+            "62": 1,
+            "64": 1,
+            "65": 8,
+            "66": 4,
+            "68": 2,
+            "70": 1,
+            "72": 1,
+            "76": 1,
+            "77": 10,
+            "78": 4,
+            "80": 1,
+            "81": 6,
+            "82": 3,
+            "83": 1,
+            "84": 4,
+            "85": 1,
+            "86": 1,
+            "88": 1,
+            "91": 5,
+            "92": 1,
+            "95": 4,
+            "04": 10,
+            "05": 3,
+            "06": 15,
+            "09": 26,
+            "02": 1,
+            "03": 1,
+            "07": 1,
+            "2A": 1
+          },
+          "intentions": {
+            "10": 1,
+            "11": 46,
+            "12": 26,
+            "13": 5,
+            "14": 1,
+            "17": 1,
+            "18": 1,
+            "21": 2,
+            "22": 1,
+            "24": 2,
+            "25": 2,
+            "27": 1,
+            "28": 1,
+            "29": 1,
+            "30": 31,
+            "31": 40,
+            "32": 32,
+            "33": 1,
+            "34": 18,
+            "35": 1,
+            "38": 1,
+            "39": 1,
+            "40": 1,
+            "41": 1,
+            "42": 1,
+            "43": 1,
+            "46": 12,
+            "47": 1,
+            "48": 7,
+            "50": 1,
+            "51": 2,
+            "52": 2,
+            "53": 1,
+            "54": 2,
+            "55": 2,
+            "57": 1,
+            "60": 2,
+            "61": 2,
+            "62": 2,
+            "63": 2,
+            "64": 1,
+            "65": 17,
+            "66": 8,
+            "67": 2,
+            "69": 1,
+            "70": 1,
+            "71": 3,
+            "72": 1,
+            "73": 1,
+            "76": 2,
+            "77": 19,
+            "78": 8,
+            "79": 1,
+            "80": 2,
+            "81": 12,
+            "82": 8,
+            "83": 6,
+            "84": 5,
+            "87": 1,
+            "88": 1,
+            "89": 2,
+            "91": 6,
+            "92": 1,
+            "93": 1,
+            "94": 1,
+            "95": 7,
+            "02": 3,
+            "04": 17,
+            "05": 6,
+            "06": 25,
+            "09": 37,
+            "2B": 1,
+            "07": 1,
+            "08": 1,
+            "01": 2
+          },
+          "recues": {},
+          "validees": {},
+          "invalides": {}
+        },
+        "finances": {
+          "recettes": {
+            "parti": 320000000,
+            "apportPersonnel": 80000000,
+            "dons": 0,
+            "emprunts": 0,
+            "avance": 0,
+            "autres": 0
+          },
+          "depenses": 18000000,
+          "donateurs": 0,
+          "refus": {
+            "nombre": 0,
+            "montantCentimes": 0,
+            "derniers": []
+          },
+          "emprunts": [],
+          "depassement": null,
+          "remboursementPrevisionnel": null
+        },
+        "preparationDebat": 0,
+        "strategie": {
+          "priorite": "parrainages",
+          "motif": "Environ 571 présentations en vue dans 92 départements : il en faut 500 de 30 départements avant le vendredi 12 mars 2027.",
+          "semaine": 5
+        }
+      },
+      "adv-canopee": {
+        "id": "adv-canopee",
+        "kind": "adversaire",
+        "label": "Campagne de Nadia Ferrand",
+        "candidate": {
+          "prenom": "Nadia",
+          "nom": "Ferrand",
+          "parti": "Canopée",
+          "positionnement": {
+            "economie": -40,
+            "societe": -65
+          },
+          "parcours": "Personnage fictif. Agronome, élue régionale.",
+          "nature": "fictif",
+          "profilId": null,
+          "personnaliteId": null,
+          "photo": null
+        },
+        "style": "equilibre",
+        "toleranceRisque": 0.5,
+        "resources": {
+          "jeunesse": 4000,
+          "dynamique": 1430,
+          "budgetCentimes": 240500000,
+          "militants": 968,
+          "notoriete": 3875,
+          "popularite": 3480,
+          "tempsHeures": 64
+        },
+        "status": "candidat",
+        "history": {
+          "popularite": [
+            3300,
+            3359,
+            3341,
+            3324,
+            3308,
+            3293,
+            3480
+          ]
+        },
+        "equipe": 0.5,
+        "implantation": [
+          "84",
+          "53",
+          "75"
+        ],
+        "objectif": "visibilite",
+        "programme": {
+          "propositions": [
+            "env-renovation-thermique",
+            "ener-sortie-nucleaire",
+            "env-transports-collectifs",
+            "agri-transition-agroecologique",
+            "just-peines-alternatives",
+            "dip-aide-developpement",
+            "inst-proportionnelle",
+            "log-construction-sociale",
+            "dip-integration-europeenne"
+          ],
+          "revirements": 0
+        },
+        "parrainages": {
+          "promesses": {
+            "14": 2,
+            "15": 29,
+            "16": 47,
+            "17": 38,
+            "19": 20,
+            "21": 1,
+            "22": 5,
+            "23": 4,
+            "24": 8,
+            "26": 4,
+            "27": 2,
+            "28": 1,
+            "29": 4,
+            "31": 1,
+            "32": 1,
+            "33": 8,
+            "34": 1,
+            "35": 4,
+            "37": 1,
+            "38": 8,
+            "39": 1,
+            "40": 5,
+            "42": 5,
+            "43": 4,
+            "44": 1,
+            "47": 5,
+            "49": 1,
+            "51": 2,
+            "54": 1,
+            "55": 1,
+            "56": 3,
+            "57": 1,
+            "59": 1,
+            "60": 2,
+            "62": 2,
+            "63": 8,
+            "64": 7,
+            "66": 1,
+            "68": 1,
+            "69": 3,
+            "72": 1,
+            "73": 4,
+            "74": 5,
+            "76": 1,
+            "77": 2,
+            "78": 1,
+            "79": 5,
+            "82": 1,
+            "86": 5,
+            "87": 3,
+            "88": 1,
+            "01": 24,
+            "03": 13,
+            "07": 19,
+            "02": 1,
+            "08": 2,
+            "09": 1
+          },
+          "intentions": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "15": 31,
+            "16": 37,
+            "17": 34,
+            "19": 15,
+            "21": 3,
+            "22": 9,
+            "23": 8,
+            "24": 15,
+            "25": 2,
+            "26": 12,
+            "27": 1,
+            "28": 1,
+            "29": 9,
+            "30": 2,
+            "31": 2,
+            "32": 1,
+            "33": 17,
+            "34": 1,
+            "35": 11,
+            "36": 1,
+            "38": 17,
+            "39": 2,
+            "40": 9,
+            "42": 11,
+            "43": 8,
+            "45": 2,
+            "46": 2,
+            "47": 11,
+            "48": 1,
+            "50": 2,
+            "51": 1,
+            "52": 2,
+            "53": 1,
+            "54": 2,
+            "55": 2,
+            "56": 8,
+            "57": 3,
+            "58": 2,
+            "59": 2,
+            "60": 1,
+            "61": 2,
+            "62": 3,
+            "63": 13,
+            "64": 18,
+            "65": 2,
+            "67": 3,
+            "68": 1,
+            "69": 8,
+            "70": 3,
+            "71": 3,
+            "72": 1,
+            "73": 9,
+            "74": 7,
+            "76": 3,
+            "77": 1,
+            "79": 7,
+            "80": 4,
+            "81": 2,
+            "83": 1,
+            "84": 1,
+            "85": 1,
+            "86": 7,
+            "87": 6,
+            "88": 2,
+            "89": 2,
+            "90": 1,
+            "91": 1,
+            "95": 1,
+            "01": 45,
+            "03": 20,
+            "06": 1,
+            "07": 27,
+            "09": 1,
+            "2B": 1,
+            "02": 3,
+            "2A": 1,
+            "04": 1
+          },
+          "recues": {},
+          "validees": {},
+          "invalides": {}
+        },
+        "finances": {
+          "recettes": {
+            "parti": 240000000,
+            "apportPersonnel": 60000000,
+            "dons": 0,
+            "emprunts": 0,
+            "avance": 0,
+            "autres": 0
+          },
+          "depenses": 59500000,
+          "donateurs": 0,
+          "refus": {
+            "nombre": 0,
+            "montantCentimes": 0,
+            "derniers": []
+          },
+          "emprunts": [],
+          "depassement": null,
+          "remboursementPrevisionnel": null
+        },
+        "preparationDebat": 0,
+        "strategie": {
+          "priorite": "popularite",
+          "motif": "7,0 % d'intentions de vote : convaincre de nouveaux électeurs.",
+          "semaine": 5
+        }
+      },
+      "adv-agora": {
+        "id": "adv-agora",
+        "kind": "adversaire",
+        "label": "Campagne de Julien Castaing",
+        "candidate": {
+          "prenom": "Julien",
+          "nom": "Castaing",
+          "parti": "Agora",
+          "positionnement": {
+            "economie": -25,
+            "societe": -20
+          },
+          "parcours": "Personnage fictif. Maire d'une ville moyenne.",
+          "nature": "fictif",
+          "profilId": null,
+          "personnaliteId": null,
+          "photo": null
+        },
+        "style": "prudent",
+        "toleranceRisque": 0.3,
+        "resources": {
+          "jeunesse": 3347,
+          "dynamique": 330,
+          "budgetCentimes": 64000000,
+          "militants": 1412,
+          "notoriete": 5109,
+          "popularite": 3634,
+          "tempsHeures": 64
+        },
+        "status": "candidat",
+        "history": {
+          "popularite": [
+            3200,
+            3190,
+            3389,
+            3464,
+            3450,
+            3528,
+            3634
+          ]
+        },
+        "equipe": 0.6,
+        "implantation": [
+          "75",
+          "76",
+          "53"
+        ],
+        "objectif": "qualification",
+        "programme": {
+          "propositions": [
+            "ret-age-62",
+            "edu-revalorisation-enseignants",
+            "sante-deserts-medicaux",
+            "log-construction-sociale",
+            "ener-mix-equilibre",
+            "secu-police-proximite",
+            "emploi-formation-continue",
+            "coll-dotations-communes",
+            "dip-integration-europeenne"
+          ],
+          "revirements": 0
+        },
+        "parrainages": {
+          "promesses": {
+            "10": 1,
+            "11": 18,
+            "12": 10,
+            "13": 1,
+            "14": 2,
+            "15": 1,
+            "16": 6,
+            "17": 10,
+            "19": 5,
+            "21": 1,
+            "22": 6,
+            "23": 6,
+            "24": 12,
+            "25": 2,
+            "26": 1,
+            "27": 1,
+            "28": 2,
+            "29": 6,
+            "30": 8,
+            "31": 12,
+            "32": 11,
+            "33": 12,
+            "34": 8,
+            "35": 7,
+            "36": 1,
+            "37": 1,
+            "38": 1,
+            "39": 1,
+            "40": 7,
+            "41": 1,
+            "42": 1,
+            "45": 1,
+            "46": 7,
+            "47": 8,
+            "48": 3,
+            "50": 1,
+            "52": 1,
+            "53": 1,
+            "54": 2,
+            "56": 5,
+            "57": 2,
+            "58": 1,
+            "59": 1,
+            "60": 1,
+            "61": 1,
+            "62": 2,
+            "63": 1,
+            "64": 11,
+            "65": 10,
+            "66": 5,
+            "67": 2,
+            "68": 1,
+            "69": 1,
+            "71": 2,
+            "72": 1,
+            "73": 1,
+            "74": 1,
+            "76": 1,
+            "77": 1,
+            "79": 5,
+            "80": 2,
+            "81": 7,
+            "82": 4,
+            "83": 1,
+            "85": 1,
+            "86": 7,
+            "87": 4,
+            "88": 1,
+            "89": 2,
+            "91": 1,
+            "94": 1,
+            "09": 13,
+            "01": 3,
+            "02": 2,
+            "04": 1,
+            "05": 1,
+            "07": 1,
+            "08": 2,
+            "2B": 1
+          },
+          "intentions": {
+            "10": 3,
+            "11": 46,
+            "12": 33,
+            "14": 3,
+            "16": 22,
+            "17": 26,
+            "18": 3,
+            "19": 17,
+            "21": 6,
+            "22": 19,
+            "23": 14,
+            "24": 32,
+            "25": 3,
+            "26": 2,
+            "27": 5,
+            "28": 1,
+            "29": 16,
+            "30": 19,
+            "31": 35,
+            "32": 27,
+            "33": 30,
+            "34": 21,
+            "35": 20,
+            "36": 1,
+            "37": 2,
+            "38": 3,
+            "39": 4,
+            "40": 19,
+            "41": 2,
+            "42": 2,
+            "43": 2,
+            "44": 2,
+            "45": 2,
+            "46": 18,
+            "47": 19,
+            "48": 8,
+            "49": 2,
+            "50": 3,
+            "51": 6,
+            "52": 3,
+            "53": 1,
+            "54": 4,
+            "55": 4,
+            "56": 14,
+            "57": 5,
+            "58": 2,
+            "59": 5,
+            "60": 4,
+            "61": 3,
+            "62": 6,
+            "63": 3,
+            "64": 32,
+            "65": 28,
+            "66": 14,
+            "67": 2,
+            "68": 2,
+            "69": 2,
+            "70": 5,
+            "71": 3,
+            "72": 2,
+            "73": 1,
+            "74": 2,
+            "76": 5,
+            "77": 3,
+            "78": 2,
+            "79": 15,
+            "80": 5,
+            "81": 19,
+            "82": 13,
+            "83": 1,
+            "84": 1,
+            "85": 1,
+            "86": 15,
+            "87": 13,
+            "88": 3,
+            "89": 2,
+            "90": 1,
+            "91": 1,
+            "95": 2,
+            "02": 5,
+            "03": 3,
+            "05": 1,
+            "09": 30,
+            "06": 1,
+            "08": 2,
+            "01": 1,
+            "07": 1,
+            "04": 1,
+            "2A": 1,
+            "2B": 1
+          },
+          "recues": {},
+          "validees": {},
+          "invalides": {}
+        },
+        "finances": {
+          "recettes": {
+            "parti": 320000000,
+            "apportPersonnel": 80000000,
+            "dons": 0,
+            "emprunts": 0,
+            "avance": 0,
+            "autres": 0
+          },
+          "depenses": 336000000,
+          "donateurs": 0,
+          "refus": {
+            "nombre": 0,
+            "montantCentimes": 0,
+            "derniers": []
+          },
+          "emprunts": [],
+          "depassement": null,
+          "remboursementPrevisionnel": null
+        },
+        "preparationDebat": 0,
+        "strategie": {
+          "priorite": "popularite",
+          "motif": "18,2 % d'intentions de vote : convaincre de nouveaux électeurs.",
+          "semaine": 5
+        }
+      },
+      "adv-boussole": {
+        "id": "adv-boussole",
+        "kind": "adversaire",
+        "label": "Campagne de Claire Delorme",
+        "candidate": {
+          "prenom": "Claire",
+          "nom": "Delorme",
+          "parti": "Boussole",
+          "positionnement": {
+            "economie": 20,
+            "societe": -10
+          },
+          "parcours": "Personnage fictif. Ancienne cheffe d'entreprise, ministre dans un gouvernement imaginaire.",
+          "nature": "fictif",
+          "profilId": null,
+          "personnaliteId": null,
+          "photo": null
+        },
+        "style": "equilibre",
+        "toleranceRisque": 0.4,
+        "resources": {
+          "jeunesse": 4191,
+          "dynamique": 717,
+          "budgetCentimes": 69500000,
+          "militants": 1609,
+          "notoriete": 5040,
+          "popularite": 3509,
+          "tempsHeures": 64
+        },
+        "status": "candidat",
+        "history": {
+          "popularite": [
+            3000,
+            3000,
+            3200,
+            3314,
+            3388,
+            3401,
+            3509
+          ]
+        },
+        "equipe": 0.75,
+        "implantation": [
+          "11",
+          "84",
+          "52"
+        ],
+        "objectif": "victoire",
+        "programme": {
+          "propositions": [
+            "eco-simplification-pme",
+            "emploi-formation-continue",
+            "pa-prime-partage-valeur",
+            "ret-systeme-points",
+            "ener-mix-equilibre",
+            "dip-integration-europeenne",
+            "def-defense-europeenne",
+            "env-ecologie-incitative",
+            "immi-integration-langue",
+            "coll-decentralisation"
+          ],
+          "revirements": 0
+        },
+        "parrainages": {
+          "promesses": {
+            "10": 1,
+            "15": 5,
+            "17": 1,
+            "19": 1,
+            "21": 2,
+            "25": 1,
+            "26": 9,
+            "28": 2,
+            "29": 1,
+            "30": 1,
+            "32": 1,
+            "33": 1,
+            "35": 1,
+            "37": 1,
+            "38": 13,
+            "42": 8,
+            "43": 6,
+            "44": 4,
+            "46": 1,
+            "47": 1,
+            "48": 1,
+            "49": 6,
+            "50": 2,
+            "51": 1,
+            "53": 7,
+            "54": 1,
+            "56": 1,
+            "57": 2,
+            "58": 1,
+            "59": 2,
+            "60": 1,
+            "62": 1,
+            "63": 11,
+            "64": 2,
+            "67": 1,
+            "68": 1,
+            "69": 7,
+            "70": 1,
+            "72": 10,
+            "73": 7,
+            "74": 5,
+            "77": 11,
+            "78": 7,
+            "80": 2,
+            "85": 6,
+            "87": 1,
+            "89": 1,
+            "91": 5,
+            "92": 1,
+            "93": 2,
+            "94": 1,
+            "95": 6,
+            "01": 15,
+            "03": 14,
+            "07": 15,
+            "02": 1,
+            "04": 1,
+            "08": 1
+          },
+          "intentions": {
+            "10": 3,
+            "11": 4,
+            "12": 2,
+            "13": 1,
+            "14": 4,
+            "15": 20,
+            "16": 2,
+            "17": 3,
+            "19": 1,
+            "21": 4,
+            "22": 3,
+            "23": 2,
+            "24": 4,
+            "25": 4,
+            "26": 28,
+            "27": 5,
+            "28": 1,
+            "29": 1,
+            "30": 2,
+            "31": 5,
+            "32": 3,
+            "33": 3,
+            "34": 2,
+            "35": 2,
+            "36": 1,
+            "37": 1,
+            "38": 39,
+            "39": 4,
+            "40": 3,
+            "41": 1,
+            "42": 26,
+            "43": 18,
+            "44": 16,
+            "45": 3,
+            "46": 2,
+            "47": 2,
+            "49": 12,
+            "50": 2,
+            "51": 4,
+            "52": 3,
+            "53": 19,
+            "54": 4,
+            "55": 4,
+            "56": 1,
+            "57": 4,
+            "58": 2,
+            "59": 3,
+            "60": 4,
+            "61": 1,
+            "62": 5,
+            "63": 37,
+            "64": 2,
+            "65": 3,
+            "66": 2,
+            "67": 3,
+            "68": 2,
+            "69": 20,
+            "70": 2,
+            "71": 5,
+            "72": 29,
+            "73": 22,
+            "74": 21,
+            "76": 4,
+            "77": 40,
+            "78": 19,
+            "79": 2,
+            "80": 3,
+            "81": 3,
+            "82": 2,
+            "83": 1,
+            "84": 1,
+            "85": 21,
+            "86": 2,
+            "87": 1,
+            "88": 4,
+            "89": 2,
+            "90": 1,
+            "91": 15,
+            "92": 2,
+            "93": 2,
+            "94": 3,
+            "95": 14,
+            "01": 49,
+            "02": 4,
+            "03": 47,
+            "04": 1,
+            "05": 1,
+            "07": 52,
+            "08": 2,
+            "09": 3,
+            "2B": 1,
+            "2A": 1,
+            "06": 1
+          },
+          "recues": {},
+          "validees": {},
+          "invalides": {}
+        },
+        "finances": {
+          "recettes": {
+            "parti": 320000000,
+            "apportPersonnel": 80000000,
+            "dons": 0,
+            "emprunts": 0,
+            "avance": 0,
+            "autres": 0
+          },
+          "depenses": 330500000,
+          "donateurs": 0,
+          "refus": {
+            "nombre": 0,
+            "montantCentimes": 0,
+            "derniers": []
+          },
+          "emprunts": [],
+          "depassement": null,
+          "remboursementPrevisionnel": null
+        },
+        "preparationDebat": 0,
+        "strategie": {
+          "priorite": "popularite",
+          "motif": "18,9 % d'intentions de vote : convaincre de nouveaux électeurs.",
+          "semaine": 5
+        }
+      },
+      "adv-pilier": {
+        "id": "adv-pilier",
+        "kind": "adversaire",
+        "label": "Campagne de Antoine Rivière",
+        "candidate": {
+          "prenom": "Antoine",
+          "nom": "Rivière",
+          "parti": "Pilier",
+          "positionnement": {
+            "economie": 50,
+            "societe": 35
+          },
+          "parcours": "Personnage fictif. Président de département.",
+          "nature": "fictif",
+          "profilId": null,
+          "personnaliteId": null,
+          "photo": null
+        },
+        "style": "prudent",
+        "toleranceRisque": 0.35,
+        "resources": {
+          "jeunesse": 5020,
+          "dynamique": 1416,
+          "budgetCentimes": 493500000,
+          "militants": 1687,
+          "notoriete": 6490,
+          "popularite": 3620,
+          "tempsHeures": 64
+        },
+        "status": "candidat",
+        "history": {
+          "popularite": [
+            3100,
+            3323,
+            3406,
+            3447,
+            3527,
+            3577,
+            3620
+          ]
+        },
+        "equipe": 0.7,
+        "implantation": [
+          "44",
+          "28",
+          "24",
+          "27"
+        ],
+        "objectif": "victoire",
+        "programme": {
+          "propositions": [
+            "eco-baisse-impots-production",
+            "emploi-assurance-chomage",
+            "ret-systeme-points",
+            "secu-recrutement-forces",
+            "just-places-prison",
+            "ener-nouveaux-reacteurs",
+            "log-acces-propriete",
+            "agri-simplification-normes",
+            "def-hausse-budget-armees",
+            "edu-autonomie-etablissements"
+          ],
+          "revirements": 0
+        },
+        "parrainages": {
+          "promesses": {
+            "10": 8,
+            "11": 2,
+            "12": 1,
+            "14": 9,
+            "17": 1,
+            "18": 4,
+            "19": 2,
+            "21": 11,
+            "22": 1,
+            "23": 2,
+            "24": 1,
+            "25": 11,
+            "26": 1,
+            "27": 10,
+            "28": 7,
+            "29": 1,
+            "30": 1,
+            "31": 2,
+            "32": 1,
+            "33": 2,
+            "35": 2,
+            "36": 5,
+            "37": 5,
+            "38": 2,
+            "39": 9,
+            "40": 1,
+            "41": 6,
+            "42": 1,
+            "45": 6,
+            "46": 1,
+            "50": 9,
+            "51": 10,
+            "52": 6,
+            "54": 10,
+            "55": 9,
+            "57": 11,
+            "58": 5,
+            "59": 1,
+            "60": 1,
+            "61": 6,
+            "62": 3,
+            "63": 2,
+            "64": 2,
+            "65": 1,
+            "67": 8,
+            "68": 7,
+            "69": 1,
+            "70": 9,
+            "71": 10,
+            "73": 1,
+            "74": 1,
+            "76": 12,
+            "77": 1,
+            "80": 2,
+            "84": 1,
+            "85": 1,
+            "86": 1,
+            "88": 8,
+            "89": 8,
+            "91": 1,
+            "95": 1,
+            "08": 24,
+            "01": 1,
+            "02": 2,
+            "06": 1,
+            "09": 1,
+            "2B": 1
+          },
+          "intentions": {
+            "10": 26,
+            "11": 3,
+            "12": 2,
+            "13": 1,
+            "14": 30,
+            "15": 2,
+            "16": 4,
+            "17": 4,
+            "18": 18,
+            "19": 1,
+            "21": 41,
+            "22": 3,
+            "23": 1,
+            "24": 4,
+            "25": 32,
+            "26": 3,
+            "27": 34,
+            "28": 22,
+            "29": 2,
+            "30": 3,
+            "31": 5,
+            "32": 4,
+            "33": 4,
+            "34": 3,
+            "35": 2,
+            "36": 13,
+            "37": 17,
+            "38": 4,
+            "39": 28,
+            "40": 3,
+            "41": 15,
+            "42": 3,
+            "43": 3,
+            "44": 2,
+            "45": 20,
+            "46": 2,
+            "47": 4,
+            "48": 2,
+            "49": 2,
+            "50": 26,
+            "51": 36,
+            "52": 25,
+            "53": 2,
+            "54": 34,
+            "55": 29,
+            "56": 3,
+            "57": 42,
+            "58": 17,
+            "59": 5,
+            "60": 6,
+            "61": 20,
+            "62": 7,
+            "63": 3,
+            "64": 4,
+            "65": 4,
+            "66": 2,
+            "67": 31,
+            "68": 20,
+            "69": 2,
+            "70": 30,
+            "71": 33,
+            "72": 4,
+            "73": 2,
+            "74": 1,
+            "76": 42,
+            "77": 5,
+            "78": 3,
+            "79": 2,
+            "80": 7,
+            "81": 2,
+            "82": 1,
+            "83": 1,
+            "84": 1,
+            "85": 2,
+            "86": 2,
+            "87": 2,
+            "88": 30,
+            "89": 25,
+            "90": 5,
+            "91": 1,
+            "95": 1,
+            "01": 3,
+            "02": 7,
+            "03": 2,
+            "05": 2,
+            "07": 4,
+            "08": 35,
+            "04": 2,
+            "09": 2,
+            "2B": 2,
+            "06": 1,
+            "2A": 1
+          },
+          "recues": {},
+          "validees": {},
+          "invalides": {}
+        },
+        "finances": {
+          "recettes": {
+            "parti": 560000000,
+            "apportPersonnel": 140000000,
+            "dons": 0,
+            "emprunts": 0,
+            "avance": 0,
+            "autres": 0
+          },
+          "depenses": 206500000,
+          "donateurs": 0,
+          "refus": {
+            "nombre": 0,
+            "montantCentimes": 0,
+            "derniers": []
+          },
+          "emprunts": [],
+          "depassement": null,
+          "remboursementPrevisionnel": null
+        },
+        "preparationDebat": 0,
+        "strategie": {
+          "priorite": "popularite",
+          "motif": "23,8 % d'intentions de vote : convaincre de nouveaux électeurs.",
+          "semaine": 5
+        }
+      },
+      "adv-rempart": {
+        "id": "adv-rempart",
+        "kind": "adversaire",
+        "label": "Campagne de Mathieu Laborde",
+        "candidate": {
+          "prenom": "Mathieu",
+          "nom": "Laborde",
+          "parti": "Rempart",
+          "positionnement": {
+            "economie": 25,
+            "societe": 80
+          },
+          "parcours": "Personnage fictif. Avocat devenu tribun.",
+          "nature": "fictif",
+          "profilId": null,
+          "personnaliteId": null,
+          "photo": null
+        },
+        "style": "offensif",
+        "toleranceRisque": 0.6,
+        "resources": {
+          "jeunesse": 2344,
+          "dynamique": 323,
+          "budgetCentimes": 483500000,
+          "militants": 1930,
+          "notoriete": 7112,
+          "popularite": 3356,
+          "tempsHeures": 64
+        },
+        "status": "candidat",
+        "history": {
+          "popularite": [
+            3400,
+            3380,
+            3438,
+            3416,
+            3395,
+            3375,
+            3356
+          ]
+        },
+        "equipe": 0.65,
+        "implantation": [
+          "32",
+          "93",
+          "44"
+        ],
+        "objectif": "victoire",
+        "programme": {
+          "propositions": [
+            "immi-referendum-quotas",
+            "dip-primaute-droit-national",
+            "ret-age-62",
+            "pa-baisse-tva-energie",
+            "secu-videoprotection",
+            "just-places-prison",
+            "edu-autorite-uniforme",
+            "def-service-national",
+            "agri-prix-planchers",
+            "coll-services-publics-ruraux",
+            "ener-nouveaux-reacteurs"
+          ],
+          "revirements": 0
+        },
+        "parrainages": {
+          "promesses": {
+            "10": 46,
+            "13": 1,
+            "14": 1,
+            "16": 1,
+            "18": 1,
+            "24": 1,
+            "25": 1,
+            "27": 1,
+            "29": 1,
+            "32": 1,
+            "33": 1,
+            "38": 1,
+            "41": 1,
+            "51": 33,
+            "52": 29,
+            "54": 30,
+            "55": 27,
+            "57": 7,
+            "59": 5,
+            "60": 5,
+            "62": 8,
+            "64": 2,
+            "65": 1,
+            "66": 1,
+            "67": 5,
+            "68": 2,
+            "72": 1,
+            "77": 1,
+            "80": 7,
+            "82": 1,
+            "83": 1,
+            "85": 1,
+            "88": 4,
+            "02": 22,
+            "04": 7,
+            "05": 6,
+            "06": 6,
+            "08": 33,
+            "03": 1
+          },
+          "intentions": {
+            "10": 47,
+            "11": 1,
+            "12": 1,
+            "13": 4,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 2,
+            "19": 1,
+            "21": 3,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 2,
+            "27": 1,
+            "28": 2,
+            "30": 1,
+            "31": 2,
+            "32": 1,
+            "33": 1,
+            "34": 1,
+            "35": 1,
+            "36": 1,
+            "37": 1,
+            "38": 1,
+            "39": 2,
+            "40": 1,
+            "42": 1,
+            "43": 1,
+            "44": 1,
+            "45": 1,
+            "46": 1,
+            "47": 1,
+            "48": 1,
+            "49": 1,
+            "50": 2,
+            "51": 39,
+            "52": 18,
+            "53": 1,
+            "54": 20,
+            "55": 19,
+            "56": 1,
+            "57": 20,
+            "58": 1,
+            "59": 18,
+            "60": 19,
+            "61": 2,
+            "62": 24,
+            "63": 2,
+            "65": 1,
+            "67": 15,
+            "68": 11,
+            "69": 1,
+            "70": 1,
+            "71": 1,
+            "73": 1,
+            "74": 1,
+            "76": 3,
+            "77": 1,
+            "78": 1,
+            "79": 1,
+            "80": 19,
+            "83": 5,
+            "84": 5,
+            "86": 1,
+            "87": 1,
+            "88": 13,
+            "89": 1,
+            "91": 1,
+            "95": 1,
+            "01": 2,
+            "02": 62,
+            "04": 19,
+            "05": 19,
+            "06": 16,
+            "07": 1,
+            "08": 40,
+            "09": 1,
+            "2B": 1,
+            "2A": 1
+          },
+          "recues": {},
+          "validees": {},
+          "invalides": {}
+        },
+        "finances": {
+          "recettes": {
+            "parti": 400000000,
+            "apportPersonnel": 100000000,
+            "dons": 0,
+            "emprunts": 0,
+            "avance": 0,
+            "autres": 0
+          },
+          "depenses": 16500000,
+          "donateurs": 0,
+          "refus": {
+            "nombre": 0,
+            "montantCentimes": 0,
+            "derniers": []
+          },
+          "emprunts": [],
+          "depassement": null,
+          "remboursementPrevisionnel": null
+        },
+        "preparationDebat": 0,
+        "strategie": {
+          "priorite": "parrainages",
+          "motif": "Environ 556 présentations en vue dans 90 départements : il en faut 500 de 30 départements avant le vendredi 12 mars 2027.",
+          "semaine": 5
+        }
+      },
+      "joueur": {
+        "id": "joueur",
+        "kind": "joueur",
+        "label": "Campagne de Claire Fontaine",
+        "candidate": {
+          "prenom": "Claire",
+          "nom": "Fontaine",
+          "parti": "Mouvement du Renouveau",
+          "positionnement": {
+            "economie": -10,
+            "societe": 20
+          },
+          "parcours": "",
+          "nature": "personnalise",
+          "profilId": null,
+          "personnaliteId": null,
+          "photo": null
+        },
+        "style": null,
+        "toleranceRisque": null,
+        "resources": {
+          "jeunesse": 783,
+          "dynamique": 0,
+          "budgetCentimes": 728000000,
+          "militants": 1504,
+          "notoriete": 6027,
+          "popularite": 3389,
+          "tempsHeures": 64
+        },
+        "status": "candidat",
+        "history": {
+          "popularite": [
+            3600,
+            3570,
+            3515,
+            3495,
+            3470,
+            3421,
+            3389
+          ]
+        },
+        "equipe": 0.5,
+        "implantation": [],
+        "objectif": null,
+        "programme": {
+          "propositions": [],
+          "revirements": 0
+        },
+        "parrainages": {
+          "promesses": {
+            "10": 2,
+            "14": 3,
+            "21": 2,
+            "22": 1,
+            "25": 1,
+            "27": 1,
+            "28": 1,
+            "31": 1,
+            "33": 2,
+            "34": 2,
+            "36": 1,
+            "39": 1,
+            "47": 1,
+            "50": 1,
+            "55": 1,
+            "57": 1,
+            "59": 1,
+            "63": 1,
+            "64": 1,
+            "65": 1,
+            "66": 1,
+            "67": 8,
+            "68": 1,
+            "72": 1,
+            "73": 1,
+            "74": 1,
+            "76": 2,
+            "77": 1,
+            "80": 2,
+            "82": 1,
+            "02": 1,
+            "04": 1,
+            "07": 1,
+            "09": 1,
+            "2A": 1,
+            "2B": 1
+          },
+          "intentions": {
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 5,
+            "15": 1,
+            "16": 2,
+            "17": 2,
+            "19": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 2,
+            "25": 2,
+            "26": 2,
+            "27": 1,
+            "28": 1,
+            "29": 1,
+            "30": 1,
+            "31": 2,
+            "32": 2,
+            "35": 2,
+            "37": 1,
+            "38": 2,
+            "39": 1,
+            "40": 2,
+            "41": 1,
+            "42": 2,
+            "43": 1,
+            "44": 1,
+            "45": 2,
+            "48": 1,
+            "49": 1,
+            "50": 1,
+            "51": 3,
+            "52": 2,
+            "53": 1,
+            "54": 3,
+            "56": 1,
+            "57": 2,
+            "58": 1,
+            "59": 1,
+            "60": 3,
+            "61": 2,
+            "62": 3,
+            "63": 1,
+            "64": 1,
+            "65": 1,
+            "67": 3,
+            "68": 1,
+            "70": 2,
+            "71": 3,
+            "72": 1,
+            "76": 1,
+            "77": 1,
+            "78": 1,
+            "79": 1,
+            "80": 2,
+            "81": 1,
+            "84": 1,
+            "85": 1,
+            "86": 1,
+            "87": 1,
+            "88": 2,
+            "91": 1,
+            "95": 1,
+            "07": 1,
+            "01": 2,
+            "02": 2,
+            "03": 1,
+            "06": 1,
+            "09": 1,
+            "08": 2,
+            "05": 1
+          },
+          "recues": {},
+          "validees": {},
+          "invalides": {}
+        },
+        "finances": {
+          "recettes": {
+            "parti": 640000000,
+            "apportPersonnel": 160000000,
+            "dons": 0,
+            "emprunts": 0,
+            "avance": 0,
+            "autres": 0
+          },
+          "depenses": 72000000,
+          "donateurs": 0,
+          "refus": {
+            "nombre": 0,
+            "montantCentimes": 0,
+            "derniers": []
+          },
+          "emprunts": [],
+          "depassement": null,
+          "remboursementPrevisionnel": null
+        },
+        "preparationDebat": 0,
+        "strategie": null
+      }
+    },
+    "scheduled": [],
+    "pendingDecisions": [],
+    "eventHistory": {
+      "colere-agricole": {
+        "count": 1,
+        "lastWeek": 0
+      },
+      "rendez-vous-elus": {
+        "count": 2,
+        "lastWeek": 4
+      },
+      "tractage-adverse": {
+        "count": 1,
+        "lastWeek": 1
+      },
+      "ralliement-maire": {
+        "count": 1,
+        "lastWeek": 2
+      },
+      "vieux-message": {
+        "count": 1,
+        "lastWeek": 3
+      },
+      "ralliement-adverse": {
+        "count": 1,
+        "lastWeek": 5
+      }
+    },
+    "suites": [],
+    "succession": null,
+    "socle": null,
+    "implantation": {
+      "adv-etincelle": {
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "21": 0,
+        "22": 0,
+        "23": 0,
+        "24": 0,
+        "25": 0,
+        "26": 0,
+        "27": 0,
+        "28": 0,
+        "29": 0,
+        "30": 0,
+        "31": 0,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0,
+        "47": 0,
+        "48": 0,
+        "49": 0,
+        "50": 0,
+        "51": 0,
+        "52": 0,
+        "53": 0,
+        "54": 0,
+        "55": 0,
+        "56": 0,
+        "57": 0,
+        "58": 0,
+        "59": 62,
+        "60": 53,
+        "61": 0,
+        "62": 53,
+        "63": 0,
+        "64": 0,
+        "65": 0,
+        "66": 0,
+        "67": 0,
+        "68": 0,
+        "69": 0,
+        "70": 0,
+        "71": 0,
+        "72": 0,
+        "73": 0,
+        "74": 0,
+        "75": 30,
+        "76": 0,
+        "77": 60,
+        "78": 39,
+        "79": 0,
+        "80": 54,
+        "81": 0,
+        "82": 0,
+        "83": 0,
+        "84": 0,
+        "85": 0,
+        "86": 0,
+        "87": 0,
+        "88": 0,
+        "89": 0,
+        "90": 0,
+        "91": 40,
+        "92": 30,
+        "93": 30,
+        "94": 30,
+        "95": 30,
+        "971": 0,
+        "972": 0,
+        "973": 0,
+        "974": 0,
+        "976": 0,
+        "01": 0,
+        "02": 51,
+        "03": 0,
+        "04": 0,
+        "05": 0,
+        "06": 0,
+        "07": 0,
+        "08": 0,
+        "09": 0,
+        "2A": 0,
+        "2B": 0
+      },
+      "adv-aurore": {
+        "10": 0,
+        "11": 62,
+        "12": 63,
+        "13": 30,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "21": 0,
+        "22": 0,
+        "23": 0,
+        "24": 0,
+        "25": 0,
+        "26": 0,
+        "27": 0,
+        "28": 0,
+        "29": 0,
+        "30": 64,
+        "31": 64,
+        "32": 64,
+        "33": 0,
+        "34": 53,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 42,
+        "47": 0,
+        "48": 42,
+        "49": 0,
+        "50": 0,
+        "51": 0,
+        "52": 0,
+        "53": 0,
+        "54": 0,
+        "55": 0,
+        "56": 0,
+        "57": 0,
+        "58": 0,
+        "59": 0,
+        "60": 0,
+        "61": 0,
+        "62": 0,
+        "63": 0,
+        "64": 0,
+        "65": 42,
+        "66": 42,
+        "67": 0,
+        "68": 0,
+        "69": 0,
+        "70": 0,
+        "71": 0,
+        "72": 0,
+        "73": 0,
+        "74": 0,
+        "75": 30,
+        "76": 0,
+        "77": 30,
+        "78": 30,
+        "79": 0,
+        "80": 0,
+        "81": 42,
+        "82": 42,
+        "83": 30,
+        "84": 30,
+        "85": 0,
+        "86": 0,
+        "87": 0,
+        "88": 0,
+        "89": 0,
+        "90": 0,
+        "91": 30,
+        "92": 30,
+        "93": 30,
+        "94": 30,
+        "95": 30,
+        "971": 0,
+        "972": 0,
+        "973": 0,
+        "974": 0,
+        "976": 0,
+        "01": 0,
+        "02": 0,
+        "03": 0,
+        "04": 35,
+        "05": 30,
+        "06": 36,
+        "07": 0,
+        "08": 0,
+        "09": 62,
+        "2A": 0,
+        "2B": 0
+      },
+      "adv-canopee": {
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 48,
+        "16": 64,
+        "17": 54,
+        "18": 0,
+        "19": 44,
+        "21": 0,
+        "22": 30,
+        "23": 34,
+        "24": 34,
+        "25": 0,
+        "26": 30,
+        "27": 0,
+        "28": 0,
+        "29": 30,
+        "30": 0,
+        "31": 0,
+        "32": 0,
+        "33": 34,
+        "34": 0,
+        "35": 30,
+        "36": 0,
+        "37": 0,
+        "38": 30,
+        "39": 0,
+        "40": 34,
+        "41": 0,
+        "42": 30,
+        "43": 30,
+        "44": 0,
+        "45": 0,
+        "46": 0,
+        "47": 34,
+        "48": 0,
+        "49": 0,
+        "50": 0,
+        "51": 0,
+        "52": 0,
+        "53": 0,
+        "54": 0,
+        "55": 0,
+        "56": 30,
+        "57": 0,
+        "58": 0,
+        "59": 0,
+        "60": 0,
+        "61": 0,
+        "62": 0,
+        "63": 30,
+        "64": 34,
+        "65": 0,
+        "66": 0,
+        "67": 0,
+        "68": 0,
+        "69": 30,
+        "70": 0,
+        "71": 0,
+        "72": 0,
+        "73": 30,
+        "74": 30,
+        "75": 23,
+        "76": 0,
+        "77": 5,
+        "78": 5,
+        "79": 34,
+        "80": 0,
+        "81": 0,
+        "82": 0,
+        "83": 0,
+        "84": 0,
+        "85": 0,
+        "86": 34,
+        "87": 34,
+        "88": 0,
+        "89": 0,
+        "90": 0,
+        "91": 5,
+        "92": 5,
+        "93": 5,
+        "94": 5,
+        "95": 5,
+        "971": 0,
+        "972": 0,
+        "973": 0,
+        "974": 0,
+        "976": 0,
+        "01": 46,
+        "02": 0,
+        "03": 36,
+        "04": 0,
+        "05": 0,
+        "06": 0,
+        "07": 37,
+        "08": 0,
+        "09": 0,
+        "2A": 0,
+        "2B": 0
+      },
+      "adv-agora": {
+        "10": 0,
+        "11": 40,
+        "12": 40,
+        "13": 0,
+        "14": 0,
+        "15": 14,
+        "16": 30,
+        "17": 30,
+        "18": 0,
+        "19": 30,
+        "21": 0,
+        "22": 30,
+        "23": 30,
+        "24": 30,
+        "25": 0,
+        "26": 14,
+        "27": 0,
+        "28": 0,
+        "29": 30,
+        "30": 30,
+        "31": 30,
+        "32": 30,
+        "33": 30,
+        "34": 30,
+        "35": 30,
+        "36": 0,
+        "37": 0,
+        "38": 14,
+        "39": 0,
+        "40": 30,
+        "41": 0,
+        "42": 14,
+        "43": 14,
+        "44": 71,
+        "45": 0,
+        "46": 30,
+        "47": 30,
+        "48": 30,
+        "49": 9,
+        "50": 0,
+        "51": 0,
+        "52": 0,
+        "53": 9,
+        "54": 0,
+        "55": 0,
+        "56": 30,
+        "57": 0,
+        "58": 0,
+        "59": 0,
+        "60": 0,
+        "61": 0,
+        "62": 0,
+        "63": 14,
+        "64": 30,
+        "65": 30,
+        "66": 30,
+        "67": 0,
+        "68": 0,
+        "69": 67,
+        "70": 0,
+        "71": 0,
+        "72": 9,
+        "73": 14,
+        "74": 14,
+        "75": 77,
+        "76": 0,
+        "77": 24,
+        "78": 24,
+        "79": 30,
+        "80": 0,
+        "81": 30,
+        "82": 30,
+        "83": 0,
+        "84": 0,
+        "85": 9,
+        "86": 30,
+        "87": 30,
+        "88": 0,
+        "89": 0,
+        "90": 0,
+        "91": 24,
+        "92": 65,
+        "93": 24,
+        "94": 24,
+        "95": 24,
+        "971": 0,
+        "972": 0,
+        "973": 0,
+        "974": 0,
+        "976": 0,
+        "01": 14,
+        "02": 0,
+        "03": 14,
+        "04": 0,
+        "05": 0,
+        "06": 0,
+        "07": 14,
+        "08": 0,
+        "09": 40,
+        "2A": 0,
+        "2B": 0
+      },
+      "adv-boussole": {
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 30,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "21": 0,
+        "22": 18,
+        "23": 0,
+        "24": 0,
+        "25": 0,
+        "26": 30,
+        "27": 0,
+        "28": 0,
+        "29": 3,
+        "30": 0,
+        "31": 0,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 3,
+        "36": 0,
+        "37": 0,
+        "38": 30,
+        "39": 0,
+        "40": 0,
+        "41": 0,
+        "42": 30,
+        "43": 30,
+        "44": 46,
+        "45": 0,
+        "46": 0,
+        "47": 0,
+        "48": 0,
+        "49": 99,
+        "50": 0,
+        "51": 0,
+        "52": 0,
+        "53": 46,
+        "54": 0,
+        "55": 0,
+        "56": 3,
+        "57": 0,
+        "58": 0,
+        "59": 68,
+        "60": 15,
+        "61": 0,
+        "62": 15,
+        "63": 30,
+        "64": 0,
+        "65": 0,
+        "66": 0,
+        "67": 0,
+        "68": 0,
+        "69": 30,
+        "70": 0,
+        "71": 0,
+        "72": 46,
+        "73": 30,
+        "74": 30,
+        "75": 36,
+        "76": 0,
+        "77": 36,
+        "78": 89,
+        "79": 0,
+        "80": 15,
+        "81": 0,
+        "82": 0,
+        "83": 0,
+        "84": 0,
+        "85": 46,
+        "86": 0,
+        "87": 0,
+        "88": 0,
+        "89": 0,
+        "90": 0,
+        "91": 36,
+        "92": 36,
+        "93": 36,
+        "94": 36,
+        "95": 36,
+        "971": 0,
+        "972": 0,
+        "973": 0,
+        "974": 0,
+        "976": 0,
+        "01": 40,
+        "02": 15,
+        "03": 40,
+        "04": 0,
+        "05": 0,
+        "06": 0,
+        "07": 40,
+        "08": 0,
+        "09": 0,
+        "2A": 0,
+        "2B": 0
+      },
+      "adv-pilier": {
+        "10": 30,
+        "11": 0,
+        "12": 0,
+        "13": 36,
+        "14": 30,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 30,
+        "19": 0,
+        "21": 30,
+        "22": 0,
+        "23": 0,
+        "24": 0,
+        "25": 30,
+        "26": 0,
+        "27": 30,
+        "28": 30,
+        "29": 0,
+        "30": 0,
+        "31": 0,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 30,
+        "37": 30,
+        "38": 0,
+        "39": 30,
+        "40": 0,
+        "41": 30,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 30,
+        "46": 0,
+        "47": 0,
+        "48": 0,
+        "49": 0,
+        "50": 30,
+        "51": 30,
+        "52": 30,
+        "53": 0,
+        "54": 30,
+        "55": 30,
+        "56": 0,
+        "57": 30,
+        "58": 30,
+        "59": 87,
+        "60": 18,
+        "61": 30,
+        "62": 18,
+        "63": 0,
+        "64": 0,
+        "65": 0,
+        "66": 0,
+        "67": 30,
+        "68": 30,
+        "69": 0,
+        "70": 30,
+        "71": 30,
+        "72": 0,
+        "73": 0,
+        "74": 0,
+        "75": 10,
+        "76": 30,
+        "77": 38,
+        "78": 10,
+        "79": 0,
+        "80": 18,
+        "81": 0,
+        "82": 0,
+        "83": 8,
+        "84": 8,
+        "85": 0,
+        "86": 0,
+        "87": 0,
+        "88": 30,
+        "89": 30,
+        "90": 30,
+        "91": 10,
+        "92": 10,
+        "93": 10,
+        "94": 10,
+        "95": 10,
+        "971": 0,
+        "972": 0,
+        "973": 0,
+        "974": 0,
+        "976": 0,
+        "01": 0,
+        "02": 18,
+        "03": 0,
+        "04": 8,
+        "05": 8,
+        "06": 8,
+        "07": 0,
+        "08": 39,
+        "09": 0,
+        "2A": 0,
+        "2B": 0
+      },
+      "adv-rempart": {
+        "10": 74,
+        "11": 0,
+        "12": 0,
+        "13": 30,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "21": 0,
+        "22": 0,
+        "23": 0,
+        "24": 0,
+        "25": 0,
+        "26": 0,
+        "27": 0,
+        "28": 0,
+        "29": 0,
+        "30": 0,
+        "31": 0,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0,
+        "47": 0,
+        "48": 0,
+        "49": 0,
+        "50": 0,
+        "51": 63,
+        "52": 53,
+        "53": 0,
+        "54": 53,
+        "55": 53,
+        "56": 0,
+        "57": 42,
+        "58": 0,
+        "59": 30,
+        "60": 30,
+        "61": 0,
+        "62": 30,
+        "63": 0,
+        "64": 0,
+        "65": 0,
+        "66": 0,
+        "67": 42,
+        "68": 42,
+        "69": 0,
+        "70": 0,
+        "71": 0,
+        "72": 0,
+        "73": 0,
+        "74": 0,
+        "75": 0,
+        "76": 0,
+        "77": 0,
+        "78": 0,
+        "79": 0,
+        "80": 30,
+        "81": 0,
+        "82": 0,
+        "83": 30,
+        "84": 30,
+        "85": 0,
+        "86": 0,
+        "87": 0,
+        "88": 42,
+        "89": 0,
+        "90": 0,
+        "91": 0,
+        "92": 0,
+        "93": 0,
+        "94": 0,
+        "95": 0,
+        "971": 0,
+        "972": 0,
+        "973": 0,
+        "974": 0,
+        "976": 0,
+        "01": 0,
+        "02": 46,
+        "03": 0,
+        "04": 35,
+        "05": 35,
+        "06": 36,
+        "07": 0,
+        "08": 74,
+        "09": 0,
+        "2A": 0,
+        "2B": 0
+      },
+      "joueur": {
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "21": 0,
+        "22": 0,
+        "23": 0,
+        "24": 0,
+        "25": 0,
+        "26": 0,
+        "27": 0,
+        "28": 0,
+        "29": 0,
+        "30": 0,
+        "31": 0,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0,
+        "47": 0,
+        "48": 0,
+        "49": 0,
+        "50": 0,
+        "51": 0,
+        "52": 0,
+        "53": 0,
+        "54": 0,
+        "55": 0,
+        "56": 0,
+        "57": 0,
+        "58": 0,
+        "59": 0,
+        "60": 0,
+        "61": 0,
+        "62": 0,
+        "63": 0,
+        "64": 0,
+        "65": 0,
+        "66": 0,
+        "67": 0,
+        "68": 0,
+        "69": 0,
+        "70": 0,
+        "71": 0,
+        "72": 0,
+        "73": 0,
+        "74": 0,
+        "75": 0,
+        "76": 0,
+        "77": 0,
+        "78": 0,
+        "79": 0,
+        "80": 0,
+        "81": 0,
+        "82": 0,
+        "83": 0,
+        "84": 0,
+        "85": 0,
+        "86": 0,
+        "87": 0,
+        "88": 0,
+        "89": 0,
+        "90": 0,
+        "91": 0,
+        "92": 0,
+        "93": 0,
+        "94": 0,
+        "95": 0,
+        "971": 0,
+        "972": 0,
+        "973": 0,
+        "974": 0,
+        "976": 0,
+        "01": 0,
+        "02": 0,
+        "03": 0,
+        "04": 0,
+        "05": 0,
+        "06": 0,
+        "07": 0,
+        "08": 0,
+        "09": 0,
+        "2A": 0,
+        "2B": 0
+      }
+    },
+    "opinion": {
+      "week": 5,
+      "round": 1,
+      "participation": 7488,
+      "intentions": {
+        "adv-agora": 1671,
+        "adv-aurore": 817,
+        "adv-boussole": 1783,
+        "adv-canopee": 1010,
+        "adv-etincelle": 307,
+        "adv-pilier": 2496,
+        "adv-rempart": 1521,
+        "joueur": 395
+      },
+      "breakdown": {
+        "adv-agora": [
+          {
+            "label": "Proximité idéologique",
+            "value": -1.041
+          },
+          {
+            "label": "Notoriété",
+            "value": 0.715
+          },
+          {
+            "label": "Popularité",
+            "value": 0.19
+          },
+          {
+            "label": "Dynamique de campagne",
+            "value": 0.131
+          },
+          {
+            "label": "Incertitude",
+            "value": 0.016
+          },
+          {
+            "label": "Programme",
+            "value": 0.445
+          },
+          {
+            "label": "Crédibilité",
+            "value": 0.253
+          },
+          {
+            "label": "Médias",
+            "value": 0.025
+          },
+          {
+            "label": "Écho chez les 18-34 ans",
+            "value": 0.087
+          },
+          {
+            "label": "Buzz sur les réseaux",
+            "value": 0.02
+          },
+          {
+            "label": "Implantation",
+            "value": 0.018
+          }
+        ],
+        "adv-aurore": [
+          {
+            "label": "Proximité idéologique",
+            "value": -1.072
+          },
+          {
+            "label": "Notoriété",
+            "value": 0.669
+          },
+          {
+            "label": "Popularité",
+            "value": 0.038
+          },
+          {
+            "label": "Dynamique de campagne",
+            "value": 0.03
+          },
+          {
+            "label": "Incertitude",
+            "value": 0.035
+          },
+          {
+            "label": "Programme",
+            "value": 0.29
+          },
+          {
+            "label": "Crédibilité",
+            "value": -0.118
+          },
+          {
+            "label": "Médias",
+            "value": 0.001
+          },
+          {
+            "label": "Écho chez les 18-34 ans",
+            "value": 0.068
+          },
+          {
+            "label": "Buzz sur les réseaux",
+            "value": 0.045
+          },
+          {
+            "label": "Implantation",
+            "value": -0.013
+          }
+        ],
+        "adv-boussole": [
+          {
+            "label": "Proximité idéologique",
+            "value": -1.015
+          },
+          {
+            "label": "Notoriété",
+            "value": 0.701
+          },
+          {
+            "label": "Popularité",
+            "value": 0.153
+          },
+          {
+            "label": "Dynamique de campagne",
+            "value": 0.138
+          },
+          {
+            "label": "Incertitude",
+            "value": 0.022
+          },
+          {
+            "label": "Programme",
+            "value": 0.456
+          },
+          {
+            "label": "Crédibilité",
+            "value": 0.258
+          },
+          {
+            "label": "Médias",
+            "value": 0.026
+          },
+          {
+            "label": "Écho chez les 18-34 ans",
+            "value": 0.119
+          },
+          {
+            "label": "Buzz sur les réseaux",
+            "value": 0.043
+          },
+          {
+            "label": "Implantation",
+            "value": 0.014
+          }
+        ],
+        "adv-canopee": [
+          {
+            "label": "Proximité idéologique",
+            "value": -1.119
+          },
+          {
+            "label": "Notoriété",
+            "value": 0.438
+          },
+          {
+            "label": "Popularité",
+            "value": 0.144
+          },
+          {
+            "label": "Dynamique de campagne",
+            "value": 0.074
+          },
+          {
+            "label": "Incertitude",
+            "value": 0.008
+          },
+          {
+            "label": "Programme",
+            "value": 0.295
+          },
+          {
+            "label": "Crédibilité",
+            "value": 0.217
+          },
+          {
+            "label": "Médias",
+            "value": 0.014
+          },
+          {
+            "label": "Écho chez les 18-34 ans",
+            "value": 0.112
+          },
+          {
+            "label": "Buzz sur les réseaux",
+            "value": 0.086
+          },
+          {
+            "label": "Implantation",
+            "value": -0.023
+          }
+        ],
+        "adv-etincelle": [
+          {
+            "label": "Proximité idéologique",
+            "value": -1.126
+          },
+          {
+            "label": "Notoriété",
+            "value": 0.029
+          },
+          {
+            "label": "Popularité",
+            "value": -0.135
+          },
+          {
+            "label": "Dynamique de campagne",
+            "value": 0.062
+          },
+          {
+            "label": "Incertitude",
+            "value": 0.009
+          },
+          {
+            "label": "Programme",
+            "value": 0.256
+          },
+          {
+            "label": "Crédibilité",
+            "value": -0.084
+          },
+          {
+            "label": "Médias",
+            "value": -0.002
+          },
+          {
+            "label": "Écho chez les 18-34 ans",
+            "value": 0.045
+          },
+          {
+            "label": "Buzz sur les réseaux",
+            "value": 0.009
+          },
+          {
+            "label": "Implantation",
+            "value": -0.021
+          }
+        ],
+        "adv-pilier": [
+          {
+            "label": "Proximité idéologique",
+            "value": -1.04
+          },
+          {
+            "label": "Notoriété",
+            "value": 0.954
+          },
+          {
+            "label": "Popularité",
+            "value": 0.186
+          },
+          {
+            "label": "Dynamique de campagne",
+            "value": 0.117
+          },
+          {
+            "label": "Incertitude",
+            "value": 0.006
+          },
+          {
+            "label": "Programme",
+            "value": 0.392
+          },
+          {
+            "label": "Crédibilité",
+            "value": 0.261
+          },
+          {
+            "label": "Médias",
+            "value": 0.023
+          },
+          {
+            "label": "Écho chez les 18-34 ans",
+            "value": 0.15
+          },
+          {
+            "label": "Buzz sur les réseaux",
+            "value": 0.085
+          },
+          {
+            "label": "Soutien de Éric Ciotti (simulé)",
+            "value": 0.035
+          },
+          {
+            "label": "Soutien de Laurent Wauquiez (simulé)",
+            "value": 0.035
+          },
+          {
+            "label": "Implantation",
+            "value": -0.003
+          }
+        ],
+        "adv-rempart": [
+          {
+            "label": "Proximité idéologique",
+            "value": -1.048
+          },
+          {
+            "label": "Notoriété",
+            "value": 1.045
+          },
+          {
+            "label": "Popularité",
+            "value": 0.107
+          },
+          {
+            "label": "Dynamique de campagne",
+            "value": -0.043
+          },
+          {
+            "label": "Incertitude",
+            "value": 0.03
+          },
+          {
+            "label": "Programme",
+            "value": 0.344
+          },
+          {
+            "label": "Crédibilité",
+            "value": 0.188
+          },
+          {
+            "label": "Médias",
+            "value": 0.021
+          },
+          {
+            "label": "Écho chez les 18-34 ans",
+            "value": 0.05
+          },
+          {
+            "label": "Buzz sur les réseaux",
+            "value": 0.019
+          },
+          {
+            "label": "Implantation",
+            "value": -0.028
+          }
+        ],
+        "joueur": [
+          {
+            "label": "Proximité idéologique",
+            "value": -1.145
+          },
+          {
+            "label": "Notoriété",
+            "value": 0.88
+          },
+          {
+            "label": "Popularité",
+            "value": 0.117
+          },
+          {
+            "label": "Dynamique de campagne",
+            "value": -0.075
+          },
+          {
+            "label": "Incertitude",
+            "value": -0.012
+          },
+          {
+            "label": "Programme",
+            "value": 0
+          },
+          {
+            "label": "Crédibilité",
+            "value": -0.12
+          },
+          {
+            "label": "Médias",
+            "value": 0
+          },
+          {
+            "label": "Écho chez les 18-34 ans",
+            "value": -0.008
+          },
+          {
+            "label": "Buzz sur les réseaux",
+            "value": 0
+          },
+          {
+            "label": "Implantation",
+            "value": -0.075
+          }
+        ]
+      },
+      "departements": {}
+    },
+    "polls": [
+      {
+        "instituteId": "opinio",
+        "institute": "Institut Opinio (fictif)",
+        "week": 0,
+        "fieldStart": "2026-09-28",
+        "fieldEnd": "2026-09-30",
+        "publishedAt": "2026-10-02",
+        "sampleSize": 1000,
+        "method": "Échantillon par quotas (sexe, âge, profession, région), questionnaire en ligne",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-0-opinio-intentions_t1",
+        "kind": "intentions_t1",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 1250,
+            "margin": 205,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-aurore",
+            "value": 1094,
+            "margin": 193,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-boussole",
+            "value": 1120,
+            "margin": 195,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-canopee",
+            "value": 875,
+            "margin": 175,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-etincelle",
+            "value": 501,
+            "margin": 135,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 2662,
+            "margin": 274,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 1924,
+            "margin": 244,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "joueur",
+            "value": 574,
+            "margin": 144,
+            "variation": null,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "opinio",
+        "institute": "Institut Opinio (fictif)",
+        "week": 0,
+        "fieldStart": "2026-09-28",
+        "fieldEnd": "2026-09-30",
+        "publishedAt": "2026-10-02",
+        "sampleSize": 1000,
+        "method": "Échantillon par quotas (sexe, âge, profession, région), questionnaire en ligne",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-0-opinio-hypothese-t2",
+        "kind": "intentions_t2",
+        "results": [
+          {
+            "actorId": "adv-pilier",
+            "value": 5514,
+            "margin": 308,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 4486,
+            "margin": 308,
+            "variation": null,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "opinio",
+        "institute": "Institut Opinio (fictif)",
+        "week": 0,
+        "fieldStart": "2026-09-28",
+        "fieldEnd": "2026-09-30",
+        "publishedAt": "2026-10-02",
+        "sampleSize": 1000,
+        "method": "Échantillon par quotas (sexe, âge, profession, région), questionnaire en ligne",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-0-opinio-popularite",
+        "kind": "popularite",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 3150,
+            "margin": 288,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-aurore",
+            "value": 3091,
+            "margin": 286,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-boussole",
+            "value": 2975,
+            "margin": 283,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-canopee",
+            "value": 3352,
+            "margin": 293,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-etincelle",
+            "value": 2313,
+            "margin": 261,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 3327,
+            "margin": 292,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 3365,
+            "margin": 293,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "joueur",
+            "value": 3550,
+            "margin": 297,
+            "variation": null,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "civis",
+        "institute": "Baromètre Civis (fictif)",
+        "week": 1,
+        "fieldStart": "2026-10-05",
+        "fieldEnd": "2026-10-07",
+        "publishedAt": "2026-10-09",
+        "sampleSize": 1500,
+        "method": "Échantillon par quotas, questionnaire en ligne et par téléphone",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-1-civis-intentions_t1",
+        "kind": "intentions_t1",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 1562,
+            "margin": 184,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-aurore",
+            "value": 1035,
+            "margin": 154,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-boussole",
+            "value": 1744,
+            "margin": 192,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-canopee",
+            "value": 731,
+            "margin": 132,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-etincelle",
+            "value": 310,
+            "margin": 88,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 2455,
+            "margin": 218,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 1689,
+            "margin": 190,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "joueur",
+            "value": 474,
+            "margin": 108,
+            "variation": null,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "civis",
+        "institute": "Baromètre Civis (fictif)",
+        "week": 1,
+        "fieldStart": "2026-10-05",
+        "fieldEnd": "2026-10-07",
+        "publishedAt": "2026-10-09",
+        "sampleSize": 1500,
+        "method": "Échantillon par quotas, questionnaire en ligne et par téléphone",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-1-civis-hypothese-t2",
+        "kind": "intentions_t2",
+        "results": [
+          {
+            "actorId": "adv-boussole",
+            "value": 3986,
+            "margin": 248,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 6014,
+            "margin": 248,
+            "variation": null,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "civis",
+        "institute": "Baromètre Civis (fictif)",
+        "week": 1,
+        "fieldStart": "2026-10-05",
+        "fieldEnd": "2026-10-07",
+        "publishedAt": "2026-10-09",
+        "sampleSize": 1500,
+        "method": "Échantillon par quotas, questionnaire en ligne et par téléphone",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-1-civis-popularite",
+        "kind": "popularite",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 3353,
+            "margin": 239,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-aurore",
+            "value": 3067,
+            "margin": 233,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-boussole",
+            "value": 3167,
+            "margin": 235,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-canopee",
+            "value": 3361,
+            "margin": 239,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-etincelle",
+            "value": 2485,
+            "margin": 219,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 3411,
+            "margin": 240,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 3432,
+            "margin": 240,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "joueur",
+            "value": 3456,
+            "margin": 241,
+            "variation": null,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "opinio",
+        "institute": "Institut Opinio (fictif)",
+        "week": 2,
+        "fieldStart": "2026-10-12",
+        "fieldEnd": "2026-10-14",
+        "publishedAt": "2026-10-16",
+        "sampleSize": 1000,
+        "method": "Échantillon par quotas (sexe, âge, profession, région), questionnaire en ligne",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-2-opinio-intentions_t1",
+        "kind": "intentions_t1",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 1930,
+            "margin": 245,
+            "variation": 680,
+            "explication": []
+          },
+          {
+            "actorId": "adv-aurore",
+            "value": 707,
+            "margin": 159,
+            "variation": -387,
+            "explication": []
+          },
+          {
+            "actorId": "adv-boussole",
+            "value": 1697,
+            "margin": 233,
+            "variation": 577,
+            "explication": []
+          },
+          {
+            "actorId": "adv-canopee",
+            "value": 630,
+            "margin": 151,
+            "variation": -245,
+            "explication": []
+          },
+          {
+            "actorId": "adv-etincelle",
+            "value": 498,
+            "margin": 135,
+            "variation": -3,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 2351,
+            "margin": 263,
+            "variation": -311,
+            "explication": []
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 1798,
+            "margin": 238,
+            "variation": -126,
+            "explication": []
+          },
+          {
+            "actorId": "joueur",
+            "value": 389,
+            "margin": 120,
+            "variation": -185,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "opinio",
+        "institute": "Institut Opinio (fictif)",
+        "week": 2,
+        "fieldStart": "2026-10-12",
+        "fieldEnd": "2026-10-14",
+        "publishedAt": "2026-10-16",
+        "sampleSize": 1000,
+        "method": "Échantillon par quotas (sexe, âge, profession, région), questionnaire en ligne",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-2-opinio-hypothese-t2",
+        "kind": "intentions_t2",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 4706,
+            "margin": 309,
+            "variation": null,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 5294,
+            "margin": 309,
+            "variation": null,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "opinio",
+        "institute": "Institut Opinio (fictif)",
+        "week": 2,
+        "fieldStart": "2026-10-12",
+        "fieldEnd": "2026-10-14",
+        "publishedAt": "2026-10-16",
+        "sampleSize": 1000,
+        "method": "Échantillon par quotas (sexe, âge, profession, région), questionnaire en ligne",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-2-opinio-popularite",
+        "kind": "popularite",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 3538,
+            "margin": 296,
+            "variation": 388,
+            "explication": []
+          },
+          {
+            "actorId": "adv-aurore",
+            "value": 3087,
+            "margin": 286,
+            "variation": -4,
+            "explication": []
+          },
+          {
+            "actorId": "adv-boussole",
+            "value": 3328,
+            "margin": 292,
+            "variation": 353,
+            "explication": []
+          },
+          {
+            "actorId": "adv-canopee",
+            "value": 3368,
+            "margin": 293,
+            "variation": 16,
+            "explication": []
+          },
+          {
+            "actorId": "adv-etincelle",
+            "value": 2461,
+            "margin": 267,
+            "variation": 148,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 3473,
+            "margin": 295,
+            "variation": 146,
+            "explication": []
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 3390,
+            "margin": 293,
+            "variation": 25,
+            "explication": []
+          },
+          {
+            "actorId": "joueur",
+            "value": 3549,
+            "margin": 297,
+            "variation": -1,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "civis",
+        "institute": "Baromètre Civis (fictif)",
+        "week": 3,
+        "fieldStart": "2026-10-19",
+        "fieldEnd": "2026-10-21",
+        "publishedAt": "2026-10-23",
+        "sampleSize": 1500,
+        "method": "Échantillon par quotas, questionnaire en ligne et par téléphone",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-3-civis-intentions_t1",
+        "kind": "intentions_t1",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 1684,
+            "margin": 189,
+            "variation": 122,
+            "explication": []
+          },
+          {
+            "actorId": "adv-aurore",
+            "value": 898,
+            "margin": 145,
+            "variation": -137,
+            "explication": []
+          },
+          {
+            "actorId": "adv-boussole",
+            "value": 2064,
+            "margin": 205,
+            "variation": 320,
+            "explication": []
+          },
+          {
+            "actorId": "adv-canopee",
+            "value": 588,
+            "margin": 119,
+            "variation": -143,
+            "explication": []
+          },
+          {
+            "actorId": "adv-etincelle",
+            "value": 272,
+            "margin": 82,
+            "variation": -38,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 2488,
+            "margin": 219,
+            "variation": 33,
+            "explication": []
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 1596,
+            "margin": 185,
+            "variation": -93,
+            "explication": []
+          },
+          {
+            "actorId": "joueur",
+            "value": 410,
+            "margin": 100,
+            "variation": -64,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "civis",
+        "institute": "Baromètre Civis (fictif)",
+        "week": 3,
+        "fieldStart": "2026-10-19",
+        "fieldEnd": "2026-10-21",
+        "publishedAt": "2026-10-23",
+        "sampleSize": 1500,
+        "method": "Échantillon par quotas, questionnaire en ligne et par téléphone",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-3-civis-hypothese-t2",
+        "kind": "intentions_t2",
+        "results": [
+          {
+            "actorId": "adv-boussole",
+            "value": 4507,
+            "margin": 252,
+            "variation": 521,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 5493,
+            "margin": 252,
+            "variation": -521,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "civis",
+        "institute": "Baromètre Civis (fictif)",
+        "week": 3,
+        "fieldStart": "2026-10-19",
+        "fieldEnd": "2026-10-21",
+        "publishedAt": "2026-10-23",
+        "sampleSize": 1500,
+        "method": "Échantillon par quotas, questionnaire en ligne et par téléphone",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-3-civis-popularite",
+        "kind": "popularite",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 3501,
+            "margin": 241,
+            "variation": 148,
+            "explication": []
+          },
+          {
+            "actorId": "adv-aurore",
+            "value": 3039,
+            "margin": 233,
+            "variation": -28,
+            "explication": []
+          },
+          {
+            "actorId": "adv-boussole",
+            "value": 3389,
+            "margin": 240,
+            "variation": 222,
+            "explication": []
+          },
+          {
+            "actorId": "adv-canopee",
+            "value": 3361,
+            "margin": 239,
+            "variation": 0,
+            "explication": []
+          },
+          {
+            "actorId": "adv-etincelle",
+            "value": 2503,
+            "margin": 219,
+            "variation": 18,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 3507,
+            "margin": 241,
+            "variation": 96,
+            "explication": []
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 3441,
+            "margin": 240,
+            "variation": 9,
+            "explication": []
+          },
+          {
+            "actorId": "joueur",
+            "value": 3449,
+            "margin": 241,
+            "variation": -7,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "opinio",
+        "institute": "Institut Opinio (fictif)",
+        "week": 4,
+        "fieldStart": "2026-10-26",
+        "fieldEnd": "2026-10-28",
+        "publishedAt": "2026-10-30",
+        "sampleSize": 1000,
+        "method": "Échantillon par quotas (sexe, âge, profession, région), questionnaire en ligne",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-4-opinio-intentions_t1",
+        "kind": "intentions_t1",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 2012,
+            "margin": 248,
+            "variation": 82,
+            "explication": [
+              {
+                "label": "Notoriété",
+                "valeur": 114
+              },
+              {
+                "label": "Dynamique de campagne",
+                "valeur": -41
+              },
+              {
+                "label": "Buzz sur les réseaux",
+                "valeur": -32
+              },
+              {
+                "label": "Écho chez les 18-34 ans",
+                "valeur": -22
+              },
+              {
+                "label": "Implantation",
+                "valeur": 15
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": 27
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": -2
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": 23
+              }
+            ]
+          },
+          {
+            "actorId": "adv-aurore",
+            "value": 631,
+            "margin": 151,
+            "variation": -76,
+            "explication": [
+              {
+                "label": "Notoriété",
+                "valeur": -40
+              },
+              {
+                "label": "Incertitude",
+                "valeur": -24
+              },
+              {
+                "label": "Dynamique de campagne",
+                "valeur": 12
+              },
+              {
+                "label": "Popularité",
+                "valeur": -10
+              },
+              {
+                "label": "Implantation",
+                "valeur": -5
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": -5
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": -2
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": -2
+              }
+            ]
+          },
+          {
+            "actorId": "adv-boussole",
+            "value": 1784,
+            "margin": 237,
+            "variation": 87,
+            "explication": [
+              {
+                "label": "Notoriété",
+                "valeur": 73
+              },
+              {
+                "label": "Médias",
+                "valeur": -62
+              },
+              {
+                "label": "Écho chez les 18-34 ans",
+                "valeur": 43
+              },
+              {
+                "label": "Incertitude",
+                "valeur": -30
+              },
+              {
+                "label": "Popularité",
+                "valeur": 18
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": 24
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": -18
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": 39
+              }
+            ]
+          },
+          {
+            "actorId": "adv-canopee",
+            "value": 566,
+            "margin": 143,
+            "variation": -64,
+            "explication": [
+              {
+                "label": "Notoriété",
+                "valeur": -33
+              },
+              {
+                "label": "Incertitude",
+                "valeur": -24
+              },
+              {
+                "label": "Popularité",
+                "valeur": -14
+              },
+              {
+                "label": "Dynamique de campagne",
+                "valeur": 9
+              },
+              {
+                "label": "Implantation",
+                "valeur": -7
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": -1
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": 3
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": 3
+              }
+            ]
+          },
+          {
+            "actorId": "adv-etincelle",
+            "value": 461,
+            "margin": 130,
+            "variation": -37,
+            "explication": [
+              {
+                "label": "Dynamique de campagne",
+                "valeur": -9
+              },
+              {
+                "label": "Notoriété",
+                "valeur": -9
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": -5
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": -14
+              }
+            ]
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 2508,
+            "margin": 269,
+            "variation": 157,
+            "explication": [
+              {
+                "label": "Médias",
+                "valeur": 56
+              },
+              {
+                "label": "Incertitude",
+                "valeur": 50
+              },
+              {
+                "label": "Popularité",
+                "valeur": 48
+              },
+              {
+                "label": "Buzz sur les réseaux",
+                "valeur": -34
+              },
+              {
+                "label": "Écho chez les 18-34 ans",
+                "valeur": -31
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": 34
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": 24
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": 10
+              }
+            ]
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 1624,
+            "margin": 229,
+            "variation": -174,
+            "explication": [
+              {
+                "label": "Notoriété",
+                "valeur": -83
+              },
+              {
+                "label": "Popularité",
+                "valeur": -38
+              },
+              {
+                "label": "Buzz sur les réseaux",
+                "valeur": 36
+              },
+              {
+                "label": "Écho chez les 18-34 ans",
+                "valeur": 26
+              },
+              {
+                "label": "Implantation",
+                "valeur": -19
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": 3
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": -6
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": -93
+              }
+            ]
+          },
+          {
+            "actorId": "joueur",
+            "value": 414,
+            "margin": 123,
+            "variation": 25,
+            "explication": [
+              {
+                "label": "Notoriété",
+                "valeur": -27
+              },
+              {
+                "label": "Dynamique de campagne",
+                "valeur": 19
+              },
+              {
+                "label": "Popularité",
+                "valeur": -16
+              },
+              {
+                "label": "Incertitude",
+                "valeur": 11
+              },
+              {
+                "label": "Buzz sur les réseaux",
+                "valeur": 10
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": -6
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": 34
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "instituteId": "opinio",
+        "institute": "Institut Opinio (fictif)",
+        "week": 4,
+        "fieldStart": "2026-10-26",
+        "fieldEnd": "2026-10-28",
+        "publishedAt": "2026-10-30",
+        "sampleSize": 1000,
+        "method": "Échantillon par quotas (sexe, âge, profession, région), questionnaire en ligne",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-4-opinio-hypothese-t2",
+        "kind": "intentions_t2",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 4723,
+            "margin": 309,
+            "variation": 17,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 5277,
+            "margin": 309,
+            "variation": -17,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "opinio",
+        "institute": "Institut Opinio (fictif)",
+        "week": 4,
+        "fieldStart": "2026-10-26",
+        "fieldEnd": "2026-10-28",
+        "publishedAt": "2026-10-30",
+        "sampleSize": 1000,
+        "method": "Échantillon par quotas (sexe, âge, profession, région), questionnaire en ligne",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-4-opinio-popularite",
+        "kind": "popularite",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 3436,
+            "margin": 294,
+            "variation": -102,
+            "explication": []
+          },
+          {
+            "actorId": "adv-aurore",
+            "value": 3015,
+            "margin": 284,
+            "variation": -72,
+            "explication": []
+          },
+          {
+            "actorId": "adv-boussole",
+            "value": 3443,
+            "margin": 294,
+            "variation": 115,
+            "explication": []
+          },
+          {
+            "actorId": "adv-canopee",
+            "value": 3270,
+            "margin": 291,
+            "variation": -98,
+            "explication": []
+          },
+          {
+            "actorId": "adv-etincelle",
+            "value": 2496,
+            "margin": 268,
+            "variation": 35,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 3605,
+            "margin": 298,
+            "variation": 132,
+            "explication": []
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 3366,
+            "margin": 293,
+            "variation": -24,
+            "explication": []
+          },
+          {
+            "actorId": "joueur",
+            "value": 3396,
+            "margin": 294,
+            "variation": -153,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "civis",
+        "institute": "Baromètre Civis (fictif)",
+        "week": 5,
+        "fieldStart": "2026-11-02",
+        "fieldEnd": "2026-11-04",
+        "publishedAt": "2026-11-06",
+        "sampleSize": 1500,
+        "method": "Échantillon par quotas, questionnaire en ligne et par téléphone",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-5-civis-intentions_t1",
+        "kind": "intentions_t1",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 1633,
+            "margin": 187,
+            "variation": -51,
+            "explication": [
+              {
+                "label": "Popularité",
+                "valeur": 41
+              },
+              {
+                "label": "Buzz sur les réseaux",
+                "valeur": -38
+              },
+              {
+                "label": "Médias",
+                "valeur": 36
+              },
+              {
+                "label": "Incertitude",
+                "valeur": -34
+              },
+              {
+                "label": "Écho chez les 18-34 ans",
+                "valeur": -32
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": 30
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": -1
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": -53
+              }
+            ]
+          },
+          {
+            "actorId": "adv-aurore",
+            "value": 945,
+            "margin": 148,
+            "variation": 47,
+            "explication": [
+              {
+                "label": "Dynamique de campagne",
+                "valeur": 33
+              },
+              {
+                "label": "Notoriété",
+                "valeur": -31
+              },
+              {
+                "label": "Incertitude",
+                "valeur": 24
+              },
+              {
+                "label": "Buzz sur les réseaux",
+                "valeur": 14
+              },
+              {
+                "label": "Écho chez les 18-34 ans",
+                "valeur": 10
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": -18
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": 16
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": -1
+              }
+            ]
+          },
+          {
+            "actorId": "adv-boussole",
+            "value": 1869,
+            "margin": 197,
+            "variation": -195,
+            "explication": [
+              {
+                "label": "Dynamique de campagne",
+                "valeur": -100
+              },
+              {
+                "label": "Buzz sur les réseaux",
+                "valeur": -90
+              },
+              {
+                "label": "Notoriété",
+                "valeur": 71
+              },
+              {
+                "label": "Incertitude",
+                "valeur": -45
+              },
+              {
+                "label": "Écho chez les 18-34 ans",
+                "valeur": -37
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": 15
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": -6
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": -3
+              }
+            ]
+          },
+          {
+            "actorId": "adv-canopee",
+            "value": 891,
+            "margin": 144,
+            "variation": 303,
+            "explication": [
+              {
+                "label": "Dynamique de campagne",
+                "valeur": 108
+              },
+              {
+                "label": "Notoriété",
+                "valeur": 75
+              },
+              {
+                "label": "Buzz sur les réseaux",
+                "valeur": 64
+              },
+              {
+                "label": "Écho chez les 18-34 ans",
+                "valeur": 47
+              },
+              {
+                "label": "Popularité",
+                "valeur": 21
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": 4
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": -27
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": 11
+              }
+            ]
+          },
+          {
+            "actorId": "adv-etincelle",
+            "value": 248,
+            "margin": 79,
+            "variation": -24,
+            "explication": [
+              {
+                "label": "Dynamique de campagne",
+                "valeur": -13
+              },
+              {
+                "label": "Notoriété",
+                "valeur": -9
+              },
+              {
+                "label": "Écho chez les 18-34 ans",
+                "valeur": -6
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": -15
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": 19
+              }
+            ]
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 2580,
+            "margin": 221,
+            "variation": 92,
+            "explication": [
+              {
+                "label": "Buzz sur les réseaux",
+                "valeur": 88
+              },
+              {
+                "label": "Soutien de Laurent Wauquiez (simulé)",
+                "valeur": 52
+              },
+              {
+                "label": "Écho chez les 18-34 ans",
+                "valeur": 45
+              },
+              {
+                "label": "Dynamique de campagne",
+                "valeur": -43
+              },
+              {
+                "label": "Médias",
+                "valeur": -18
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": -17
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": 36
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": -51
+              }
+            ]
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 1468,
+            "margin": 179,
+            "variation": -128,
+            "explication": [
+              {
+                "label": "Notoriété",
+                "valeur": -82
+              },
+              {
+                "label": "Popularité",
+                "valeur": -49
+              },
+              {
+                "label": "Incertitude",
+                "valeur": 48
+              },
+              {
+                "label": "Buzz sur les réseaux",
+                "valeur": -35
+              },
+              {
+                "label": "Écho chez les 18-34 ans",
+                "valeur": -23
+              },
+              {
+                "label": "Autres facteurs",
+                "valeur": -28
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": -19
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": 60
+              }
+            ]
+          },
+          {
+            "actorId": "joueur",
+            "value": 366,
+            "margin": 95,
+            "variation": -44,
+            "explication": [
+              {
+                "label": "Notoriété",
+                "valeur": -27
+              },
+              {
+                "label": "Popularité",
+                "valeur": -20
+              },
+              {
+                "label": "Dynamique de campagne",
+                "valeur": 9
+              },
+              {
+                "label": "Médias",
+                "valeur": -5
+              },
+              {
+                "label": "Écho chez les 18-34 ans",
+                "valeur": -5
+              },
+              {
+                "label": "Effets combinés des facteurs",
+                "valeur": -14
+              },
+              {
+                "label": "Écart d’échantillon et arrondis",
+                "valeur": 18
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "instituteId": "civis",
+        "institute": "Baromètre Civis (fictif)",
+        "week": 5,
+        "fieldStart": "2026-11-02",
+        "fieldEnd": "2026-11-04",
+        "publishedAt": "2026-11-06",
+        "sampleSize": 1500,
+        "method": "Échantillon par quotas, questionnaire en ligne et par téléphone",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-5-civis-hypothese-t2",
+        "kind": "intentions_t2",
+        "results": [
+          {
+            "actorId": "adv-boussole",
+            "value": 4422,
+            "margin": 251,
+            "variation": -85,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 5578,
+            "margin": 251,
+            "variation": 85,
+            "explication": []
+          }
+        ]
+      },
+      {
+        "instituteId": "civis",
+        "institute": "Baromètre Civis (fictif)",
+        "week": 5,
+        "fieldStart": "2026-11-02",
+        "fieldEnd": "2026-11-04",
+        "publishedAt": "2026-11-06",
+        "sampleSize": 1500,
+        "method": "Échantillon par quotas, questionnaire en ligne et par téléphone",
+        "limits": "Sondage simulé par le jeu. Intentions mesurées parmi les personnes certaines d'aller voter et exprimant un choix. Marge d'erreur indicative, calculée comme pour un échantillon aléatoire de même taille (méthode des quotas). Échantillon redressé : seul un quart de l'écart d'échantillonnage est conservé (hypothèse du jeu), d'où des vagues stables sans fait nouveau. Un sondage décrit l'opinion à la date du terrain : ce n'est pas une prédiction du résultat.",
+        "nature": "sondage",
+        "id": "p-5-civis-popularite",
+        "kind": "popularite",
+        "results": [
+          {
+            "actorId": "adv-agora",
+            "value": 3614,
+            "margin": 243,
+            "variation": 113,
+            "explication": []
+          },
+          {
+            "actorId": "adv-aurore",
+            "value": 3140,
+            "margin": 235,
+            "variation": 101,
+            "explication": []
+          },
+          {
+            "actorId": "adv-boussole",
+            "value": 3548,
+            "margin": 242,
+            "variation": 159,
+            "explication": []
+          },
+          {
+            "actorId": "adv-canopee",
+            "value": 3485,
+            "margin": 241,
+            "variation": 124,
+            "explication": []
+          },
+          {
+            "actorId": "adv-etincelle",
+            "value": 2564,
+            "margin": 221,
+            "variation": 61,
+            "explication": []
+          },
+          {
+            "actorId": "adv-pilier",
+            "value": 3642,
+            "margin": 244,
+            "variation": 135,
+            "explication": []
+          },
+          {
+            "actorId": "adv-rempart",
+            "value": 3380,
+            "margin": 239,
+            "variation": -61,
+            "explication": []
+          },
+          {
+            "actorId": "joueur",
+            "value": 3405,
+            "margin": 240,
+            "variation": -44,
+            "explication": []
+          }
+        ]
+      }
+    ],
+    "sondagesBase": {
+      "opinio": {
+        "semaine": 4,
+        "tour": 1,
+        "intentions": {
+          "adv-agora": 1823,
+          "adv-aurore": 745,
+          "adv-boussole": 1889,
+          "adv-canopee": 703,
+          "adv-etincelle": 344,
+          "adv-pilier": 2381,
+          "adv-rempart": 1658,
+          "joueur": 457
+        },
+        "facteurs": {
+          "adv-agora": {
+            "Proximité idéologique": -1.041,
+            "Notoriété": 0.693,
+            "Popularité": 0.158,
+            "Dynamique de campagne": 0.123,
+            "Incertitude": 0.059,
+            "Programme": 0.445,
+            "Crédibilité": 0.253,
+            "Médias": 0.034,
+            "Écho chez les 18-34 ans": 0.093,
+            "Buzz sur les réseaux": 0.03,
+            "Implantation": 0.007
+          },
+          "adv-aurore": {
+            "Proximité idéologique": -1.072,
+            "Notoriété": 0.641,
+            "Popularité": 0.018,
+            "Dynamique de campagne": -0.007,
+            "Incertitude": 0.002,
+            "Programme": 0.29,
+            "Crédibilité": -0.118,
+            "Médias": -0.001,
+            "Écho chez les 18-34 ans": 0.041,
+            "Buzz sur les réseaux": 0.017,
+            "Implantation": -0.014
+          },
+          "adv-boussole": {
+            "Proximité idéologique": -1.015,
+            "Notoriété": 0.644,
+            "Popularité": 0.12,
+            "Dynamique de campagne": 0.18,
+            "Incertitude": 0.063,
+            "Programme": 0.456,
+            "Crédibilité": 0.258,
+            "Médias": -0.012,
+            "Écho chez les 18-34 ans": 0.125,
+            "Buzz sur les réseaux": 0.066,
+            "Implantation": 0.007
+          },
+          "adv-canopee": {
+            "Proximité idéologique": -1.119,
+            "Notoriété": 0.291,
+            "Popularité": 0.088,
+            "Dynamique de campagne": -0.034,
+            "Incertitude": 0.006,
+            "Programme": 0.295,
+            "Crédibilité": 0.217,
+            "Médias": 0.006,
+            "Écho chez les 18-34 ans": 0.047,
+            "Buzz sur les réseaux": 0.012,
+            "Implantation": -0.028
+          },
+          "adv-etincelle": {
+            "Proximité idéologique": -1.126,
+            "Notoriété": 0.01,
+            "Popularité": -0.146,
+            "Dynamique de campagne": 0.08,
+            "Incertitude": 0.009,
+            "Programme": 0.256,
+            "Crédibilité": -0.084,
+            "Médias": -0.003,
+            "Écho chez les 18-34 ans": 0.048,
+            "Buzz sur les réseaux": 0.014,
+            "Implantation": -0.023
+          },
+          "adv-pilier": {
+            "Proximité idéologique": -1.04,
+            "Notoriété": 0.917,
+            "Popularité": 0.173,
+            "Dynamique de campagne": 0.134,
+            "Incertitude": 0.035,
+            "Programme": 0.392,
+            "Crédibilité": 0.261,
+            "Médias": 0.032,
+            "Écho chez les 18-34 ans": 0.112,
+            "Buzz sur les réseaux": 0.029,
+            "Soutien de Éric Ciotti (simulé)": 0.035,
+            "Implantation": -0.002
+          },
+          "adv-rempart": {
+            "Proximité idéologique": -1.048,
+            "Notoriété": 1.046,
+            "Popularité": 0.113,
+            "Dynamique de campagne": -0.024,
+            "Incertitude": 0.025,
+            "Programme": 0.344,
+            "Crédibilité": 0.188,
+            "Médias": 0.021,
+            "Écho chez les 18-34 ans": 0.054,
+            "Buzz sur les réseaux": 0.03,
+            "Implantation": -0.031
+          },
+          "joueur": {
+            "Proximité idéologique": -1.145,
+            "Notoriété": 0.88,
+            "Popularité": 0.126,
+            "Dynamique de campagne": -0.071,
+            "Incertitude": 0.016,
+            "Programme": 0,
+            "Crédibilité": -0.12,
+            "Médias": 0.003,
+            "Écho chez les 18-34 ans": -0.007,
+            "Buzz sur les réseaux": 0,
+            "Implantation": -0.075
+          }
+        }
+      },
+      "civis": {
+        "semaine": 5,
+        "tour": 1,
+        "intentions": {
+          "adv-agora": 1671,
+          "adv-aurore": 817,
+          "adv-boussole": 1783,
+          "adv-canopee": 1010,
+          "adv-etincelle": 307,
+          "adv-pilier": 2496,
+          "adv-rempart": 1521,
+          "joueur": 395
+        },
+        "facteurs": {
+          "adv-agora": {
+            "Proximité idéologique": -1.041,
+            "Notoriété": 0.715,
+            "Popularité": 0.19,
+            "Dynamique de campagne": 0.131,
+            "Incertitude": 0.016,
+            "Programme": 0.445,
+            "Crédibilité": 0.253,
+            "Médias": 0.025,
+            "Écho chez les 18-34 ans": 0.087,
+            "Buzz sur les réseaux": 0.02,
+            "Implantation": 0.018
+          },
+          "adv-aurore": {
+            "Proximité idéologique": -1.072,
+            "Notoriété": 0.669,
+            "Popularité": 0.038,
+            "Dynamique de campagne": 0.03,
+            "Incertitude": 0.035,
+            "Programme": 0.29,
+            "Crédibilité": -0.118,
+            "Médias": 0.001,
+            "Écho chez les 18-34 ans": 0.068,
+            "Buzz sur les réseaux": 0.045,
+            "Implantation": -0.013
+          },
+          "adv-boussole": {
+            "Proximité idéologique": -1.015,
+            "Notoriété": 0.701,
+            "Popularité": 0.153,
+            "Dynamique de campagne": 0.138,
+            "Incertitude": 0.022,
+            "Programme": 0.456,
+            "Crédibilité": 0.258,
+            "Médias": 0.026,
+            "Écho chez les 18-34 ans": 0.119,
+            "Buzz sur les réseaux": 0.043,
+            "Implantation": 0.014
+          },
+          "adv-canopee": {
+            "Proximité idéologique": -1.119,
+            "Notoriété": 0.438,
+            "Popularité": 0.144,
+            "Dynamique de campagne": 0.074,
+            "Incertitude": 0.008,
+            "Programme": 0.295,
+            "Crédibilité": 0.217,
+            "Médias": 0.014,
+            "Écho chez les 18-34 ans": 0.112,
+            "Buzz sur les réseaux": 0.086,
+            "Implantation": -0.023
+          },
+          "adv-etincelle": {
+            "Proximité idéologique": -1.126,
+            "Notoriété": 0.029,
+            "Popularité": -0.135,
+            "Dynamique de campagne": 0.062,
+            "Incertitude": 0.009,
+            "Programme": 0.256,
+            "Crédibilité": -0.084,
+            "Médias": -0.002,
+            "Écho chez les 18-34 ans": 0.045,
+            "Buzz sur les réseaux": 0.009,
+            "Implantation": -0.021
+          },
+          "adv-pilier": {
+            "Proximité idéologique": -1.04,
+            "Notoriété": 0.954,
+            "Popularité": 0.186,
+            "Dynamique de campagne": 0.117,
+            "Incertitude": 0.006,
+            "Programme": 0.392,
+            "Crédibilité": 0.261,
+            "Médias": 0.023,
+            "Écho chez les 18-34 ans": 0.15,
+            "Buzz sur les réseaux": 0.085,
+            "Soutien de Éric Ciotti (simulé)": 0.035,
+            "Soutien de Laurent Wauquiez (simulé)": 0.035,
+            "Implantation": -0.003
+          },
+          "adv-rempart": {
+            "Proximité idéologique": -1.048,
+            "Notoriété": 1.045,
+            "Popularité": 0.107,
+            "Dynamique de campagne": -0.043,
+            "Incertitude": 0.03,
+            "Programme": 0.344,
+            "Crédibilité": 0.188,
+            "Médias": 0.021,
+            "Écho chez les 18-34 ans": 0.05,
+            "Buzz sur les réseaux": 0.019,
+            "Implantation": -0.028
+          },
+          "joueur": {
+            "Proximité idéologique": -1.145,
+            "Notoriété": 0.88,
+            "Popularité": 0.117,
+            "Dynamique de campagne": -0.075,
+            "Incertitude": -0.012,
+            "Programme": 0,
+            "Crédibilité": -0.12,
+            "Médias": 0,
+            "Écho chez les 18-34 ans": -0.008,
+            "Buzz sur les réseaux": 0,
+            "Implantation": -0.075
+          }
+        }
+      }
+    },
+    "elections": {
+      "t1": null,
+      "t2": null,
+      "consignes": [],
+      "debate": null,
+      "debateDetail": null
+    },
+    "calendar": {
+      "blockedBy": null,
+      "blockedMessage": null
+    },
+    "campagne": {
+      "parrainages": "modelise",
+      "finances": "complet"
+    },
+    "medias": {
+      "semaine": 5,
+      "couverture": {
+        "tf1": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 21
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 15
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 16
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 35
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -28
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 29
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 25
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": -8
+          }
+        },
+        "france-2": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 30
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 10
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 45
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 36
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -28
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 3
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 17
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": -8
+          }
+        },
+        "france-3": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 44
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": -10
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 44
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 15
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -13
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 37
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 25
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": -5
+          }
+        },
+        "france-5": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 26
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 13
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 47
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 9
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -9
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 31
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 0
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 21
+          }
+        },
+        "m6": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 32
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": -25
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 8
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 13
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -13
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 41
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 21
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 8
+          }
+        },
+        "tmc": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 11
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 9
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 4
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 19
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -14
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 48
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 6
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 22
+          }
+        },
+        "bfmtv": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 3
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 4
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 29
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": -4
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": 6
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 48
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 33
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 29
+          }
+        },
+        "cnews": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 28
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 20
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 12
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": -1
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -6
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 22
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 17
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 9
+          }
+        },
+        "lci": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 50
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": -4
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 31
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 9
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -37
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 4
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 18
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": -18
+          }
+        },
+        "franceinfo-tv": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 31
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 12
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 45
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 8
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -25
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 37
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 22
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 5
+          }
+        },
+        "rmc-story": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 17
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 13
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 2
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 2
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -27
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 22
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 34
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 11
+          }
+        },
+        "t18": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 37
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": -10
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 32
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 9
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -17
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 23
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 37
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": -15
+          }
+        },
+        "france-inter": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 31
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": -20
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": -1
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 5
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -18
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 39
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 38
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 25
+          }
+        },
+        "franceinfo-radio": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 19
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 22
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 33
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 39
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -37
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 19
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 25
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 1
+          }
+        },
+        "rtl": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 19
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": -16
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 42
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 7
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": 1
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 5
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": -3
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": -18
+          }
+        },
+        "rmc": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 37
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 11
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 33
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 23
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -1
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 20
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 19
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": -15
+          }
+        },
+        "europe-1": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 47
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 4
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 2
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 30
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -11
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 14
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 21
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": -7
+          }
+        },
+        "france-culture": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 32
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": -7
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 2
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 18
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -18
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 24
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": -7
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": -17
+          }
+        },
+        "le-parisien": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 43
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": -20
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 21
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 0
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": 3
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 50
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 6
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": -6
+          }
+        },
+        "le-monde": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 23
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 14
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 39
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 31
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -12
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 49
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 40
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": -15
+          }
+        },
+        "le-figaro": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 26
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": -8
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 2
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 4
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": 10
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 5
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 17
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 28
+          }
+        },
+        "liberation": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 36
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 21
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 43
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 14
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -10
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 24
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 31
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 15
+          }
+        },
+        "les-echos": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 29
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": -13
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 16
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 20
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": 5
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 43
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 36
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 12
+          }
+        },
+        "la-croix": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 8
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 9
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": -1
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 40
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": 9
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 12
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 19
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": 5
+          }
+        },
+        "l-humanite": {
+          "adv-agora": {
+            "exposition": 1123,
+            "tonalite": 20
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 5
+          },
+          "adv-boussole": {
+            "exposition": 1505,
+            "tonalite": 38
+          },
+          "adv-canopee": {
+            "exposition": 877,
+            "tonalite": 28
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": -7
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 38
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 4
+          },
+          "joueur": {
+            "exposition": 929,
+            "tonalite": -8
+          }
+        },
+        "pqr": {
+          "adv-agora": {
+            "exposition": 723,
+            "tonalite": 27
+          },
+          "adv-aurore": {
+            "exposition": 678,
+            "tonalite": 11
+          },
+          "adv-boussole": {
+            "exposition": 705,
+            "tonalite": 6
+          },
+          "adv-canopee": {
+            "exposition": 477,
+            "tonalite": 31
+          },
+          "adv-etincelle": {
+            "exposition": 260,
+            "tonalite": 9
+          },
+          "adv-pilier": {
+            "exposition": 1038,
+            "tonalite": 47
+          },
+          "adv-rempart": {
+            "exposition": 1190,
+            "tonalite": 39
+          },
+          "joueur": {
+            "exposition": 1029,
+            "tonalite": -2
+          }
+        }
+      },
+      "indice": {
+        "adv-agora": 0.031,
+        "adv-aurore": 0.001,
+        "adv-boussole": 0.032,
+        "adv-canopee": 0.017,
+        "adv-etincelle": -0.003,
+        "adv-pilier": 0.029,
+        "adv-rempart": 0.026,
+        "joueur": 0
+      },
+      "interviews": []
+    },
+    "relations": {
+      "adv-agora|adv-aurore": {
+        "a": "adv-agora",
+        "b": "adv-aurore",
+        "confiance": 19,
+        "proximite": 76,
+        "rivalite": 0,
+        "historique": [
+          {
+            "semaine": 1,
+            "libelle": "Rivalité accrue : intentions de vote proches et électorat commun"
+          }
+        ]
+      },
+      "adv-agora|adv-boussole": {
+        "a": "adv-agora",
+        "b": "adv-boussole",
+        "confiance": 14,
+        "proximite": 77,
+        "rivalite": 78,
+        "historique": [
+          {
+            "semaine": 1,
+            "libelle": "Rivalité accrue : intentions de vote proches et électorat commun"
+          },
+          {
+            "semaine": 5,
+            "libelle": "Rivalité accrue : intentions de vote proches et électorat commun"
+          }
+        ]
+      },
+      "adv-agora|adv-canopee": {
+        "a": "adv-agora",
+        "b": "adv-canopee",
+        "confiance": 19,
+        "proximite": 76,
+        "rivalite": 0,
+        "historique": [
+          {
+            "semaine": 1,
+            "libelle": "Rivalité accrue : intentions de vote proches et électorat commun"
+          }
+        ]
+      },
+      "adv-agora|adv-etincelle": {
+        "a": "adv-agora",
+        "b": "adv-etincelle",
+        "confiance": 13,
+        "proximite": 66,
+        "rivalite": 0,
+        "historique": []
+      },
+      "adv-agora|adv-pilier": {
+        "a": "adv-agora",
+        "b": "adv-pilier",
+        "confiance": 2,
+        "proximite": 53,
+        "rivalite": 30,
+        "historique": []
+      },
+      "adv-agora|adv-rempart": {
+        "a": "adv-agora",
+        "b": "adv-rempart",
+        "confiance": -5,
+        "proximite": 44,
+        "rivalite": 51,
+        "historique": []
+      },
+      "adv-agora|joueur": {
+        "a": "adv-agora",
+        "b": "joueur",
+        "confiance": 23,
+        "proximite": 79,
+        "rivalite": 0,
+        "historique": []
+      },
+      "adv-aurore|adv-boussole": {
+        "a": "adv-aurore",
+        "b": "adv-boussole",
+        "confiance": 1,
+        "proximite": 54,
+        "rivalite": 0,
+        "historique": [
+          {
+            "semaine": 1,
+            "libelle": "Rivalité accrue : intentions de vote proches et électorat commun"
+          }
+        ]
+      },
+      "adv-aurore|adv-canopee": {
+        "a": "adv-aurore",
+        "b": "adv-canopee",
+        "confiance": 17,
+        "proximite": 84,
+        "rivalite": 85,
+        "historique": [
+          {
+            "semaine": 1,
+            "libelle": "Rivalité accrue : intentions de vote proches et électorat commun"
+          }
+        ]
+      },
+      "adv-aurore|adv-etincelle": {
+        "a": "adv-aurore",
+        "b": "adv-etincelle",
+        "confiance": 30,
+        "proximite": 87,
+        "rivalite": 54,
+        "historique": []
+      },
+      "adv-aurore|adv-pilier": {
+        "a": "adv-aurore",
+        "b": "adv-pilier",
+        "confiance": -16,
+        "proximite": 30,
+        "rivalite": 0,
+        "historique": []
+      },
+      "adv-aurore|adv-rempart": {
+        "a": "adv-aurore",
+        "b": "adv-rempart",
+        "confiance": -22,
+        "proximite": 23,
+        "rivalite": 4,
+        "historique": []
+      },
+      "adv-aurore|joueur": {
+        "a": "adv-aurore",
+        "b": "joueur",
+        "confiance": 6,
+        "proximite": 57,
+        "rivalite": 50,
+        "historique": []
+      },
+      "adv-boussole|adv-canopee": {
+        "a": "adv-boussole",
+        "b": "adv-canopee",
+        "confiance": 7,
+        "proximite": 59,
+        "rivalite": 0,
+        "historique": []
+      },
+      "adv-boussole|adv-etincelle": {
+        "a": "adv-boussole",
+        "b": "adv-etincelle",
+        "confiance": -6,
+        "proximite": 43,
+        "rivalite": 0,
+        "historique": []
+      },
+      "adv-boussole|adv-pilier": {
+        "a": "adv-boussole",
+        "b": "adv-pilier",
+        "confiance": 18,
+        "proximite": 73,
+        "rivalite": 41,
+        "historique": []
+      },
+      "adv-boussole|adv-rempart": {
+        "a": "adv-boussole",
+        "b": "adv-rempart",
+        "confiance": 2,
+        "proximite": 55,
+        "rivalite": 53,
+        "historique": [
+          {
+            "semaine": 3,
+            "libelle": "Rivalité accrue : intentions de vote proches et électorat commun"
+          }
+        ]
+      },
+      "adv-boussole|joueur": {
+        "a": "adv-boussole",
+        "b": "joueur",
+        "confiance": 23,
+        "proximite": 79,
+        "rivalite": 0,
+        "historique": []
+      },
+      "adv-canopee|adv-etincelle": {
+        "a": "adv-canopee",
+        "b": "adv-etincelle",
+        "confiance": 18,
+        "proximite": 72,
+        "rivalite": 52,
+        "historique": []
+      },
+      "adv-canopee|adv-pilier": {
+        "a": "adv-canopee",
+        "b": "adv-pilier",
+        "confiance": -14,
+        "proximite": 33,
+        "rivalite": 0,
+        "historique": []
+      },
+      "adv-canopee|adv-rempart": {
+        "a": "adv-canopee",
+        "b": "adv-rempart",
+        "confiance": -23,
+        "proximite": 21,
+        "rivalite": 2,
+        "historique": []
+      },
+      "adv-canopee|joueur": {
+        "a": "adv-canopee",
+        "b": "joueur",
+        "confiance": 4,
+        "proximite": 55,
+        "rivalite": 52,
+        "historique": []
+      },
+      "adv-etincelle|adv-pilier": {
+        "a": "adv-etincelle",
+        "b": "adv-pilier",
+        "confiance": -23,
+        "proximite": 21,
+        "rivalite": 0,
+        "historique": []
+      },
+      "adv-etincelle|adv-rempart": {
+        "a": "adv-etincelle",
+        "b": "adv-rempart",
+        "confiance": -26,
+        "proximite": 17,
+        "rivalite": 0,
+        "historique": []
+      },
+      "adv-etincelle|joueur": {
+        "a": "adv-etincelle",
+        "b": "joueur",
+        "confiance": 0,
+        "proximite": 50,
+        "rivalite": 58,
+        "historique": []
+      },
+      "adv-pilier|adv-rempart": {
+        "a": "adv-pilier",
+        "b": "adv-rempart",
+        "confiance": 19,
+        "proximite": 74,
+        "rivalite": 23,
+        "historique": []
+      },
+      "adv-pilier|joueur": {
+        "a": "adv-pilier",
+        "b": "joueur",
+        "confiance": 15,
+        "proximite": 69,
+        "rivalite": 0,
+        "historique": []
+      },
+      "adv-rempart|joueur": {
+        "a": "adv-rempart",
+        "b": "joueur",
+        "confiance": 12,
+        "proximite": 65,
+        "rivalite": 0,
+        "historique": []
+      }
+    },
+    "alliances": [],
+    "cycle": {
+      "annee": 2027,
+      "decalageSemaines": 0
+    },
+    "quinquennat": null,
+    "historique": {
+      "presidentielles": [],
+      "quinquennats": []
+    },
+    "parlement": null,
+    "economie": null,
+    "legislatives": null,
+    "scenario": "standard",
+    "consequences": [],
+    "numerique": {
+      "publications": [
+        {
+          "id": "a-0-adv-aurore-1",
+          "semaine": 0,
+          "acteurId": "adv-aurore",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 500163,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@geek_en_pyjama",
+              "texte": "Partagez partout, il faut que ça se sache !",
+              "ton": "positif",
+              "jaime": 218
+            },
+            {
+              "compte": "@retraite_actif",
+              "texte": "Format long, je finirai demain.",
+              "ton": "neutre",
+              "jaime": 146
+            },
+            {
+              "compte": "@maman_solo_31",
+              "texte": "La jeunesse est là, Aurore aussi.",
+              "ton": "positif",
+              "jaime": 101
+            }
+          ]
+        },
+        {
+          "id": "a-0-adv-canopee-0",
+          "semaine": 0,
+          "acteurId": "adv-canopee",
+          "actionId": "live-twitch",
+          "formatId": "direct",
+          "vues": 45644,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@coloc_a_rennes",
+              "texte": "Le passage sur le pouvoir d’achat était très clair.",
+              "ton": "positif",
+              "jaime": 27
+            },
+            {
+              "compte": "@paysan_du_cantal",
+              "texte": "Ça, c’est une séquence qui va marquer la campagne.",
+              "ton": "positif",
+              "jaime": 23
+            },
+            {
+              "compte": "@runneuse_du_matin",
+              "texte": "Source ? Je veux voir les chiffres.",
+              "ton": "neutre",
+              "jaime": 12
+            }
+          ]
+        },
+        {
+          "id": "a-0-adv-canopee-1",
+          "semaine": 0,
+          "acteurId": "adv-canopee",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 464142,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@chauffeur_de_nuit",
+              "texte": "Masterclass. Pas d’élément de langage, du vrai.",
+              "ton": "positif",
+              "jaime": 230
+            },
+            {
+              "compte": "@bus_de_7h12",
+              "texte": "Je note, je compare, je déciderai en avril.",
+              "ton": "neutre",
+              "jaime": 186
+            },
+            {
+              "compte": "@le_vieux_prof",
+              "texte": "Ça mérite plus de vues que ça.",
+              "ton": "positif",
+              "jaime": 129
+            }
+          ]
+        },
+        {
+          "id": "a-0-adv-etincelle-0",
+          "semaine": 0,
+          "acteurId": "adv-etincelle",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 328836,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@chauffeur_de_nuit",
+              "texte": "Respect pour la constance du discours.",
+              "ton": "positif",
+              "jaime": 162
+            },
+            {
+              "compte": "@lyceenne_engagee",
+              "texte": "Je reste partagé après ces heures d’entretien.",
+              "ton": "neutre",
+              "jaime": 140
+            },
+            {
+              "compte": "@bricoleur_du_dimanche",
+              "texte": "On sent quelqu’un qui a vécu, ça change des plateaux.",
+              "ton": "positif",
+              "jaime": 99
+            }
+          ]
+        },
+        {
+          "id": "a-0-adv-pilier-0",
+          "semaine": 0,
+          "acteurId": "adv-pilier",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 705123,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@coloc_a_rennes",
+              "texte": "Je retiens surtout la séquence sur l’école.",
+              "ton": "positif",
+              "jaime": 270
+            },
+            {
+              "compte": "@geek_en_pyjama",
+              "texte": "Format idéal : on comprend enfin le personnage.",
+              "ton": "positif",
+              "jaime": 269
+            },
+            {
+              "compte": "@maman_solo_31",
+              "texte": "Un peu tout et son contraire, non ?",
+              "ton": "neutre",
+              "jaime": 179
+            }
+          ]
+        },
+        {
+          "id": "a-0-adv-pilier-1",
+          "semaine": 0,
+          "acteurId": "adv-pilier",
+          "actionId": "decryptage",
+          "formatId": "decryptage",
+          "vues": 1072484,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@dev_en_freelance",
+              "texte": "On attend le chiffrage complet.",
+              "ton": "neutre",
+              "jaime": 611
+            },
+            {
+              "compte": "@ancien_syndicaliste",
+              "texte": "Enfin une explication que ma grand-mère comprendrait.",
+              "ton": "positif",
+              "jaime": 318
+            },
+            {
+              "compte": "@fan_de_stats",
+              "texte": "Ça donne envie d’aller voter.",
+              "ton": "positif",
+              "jaime": 307
+            }
+          ]
+        },
+        {
+          "id": "a-0-adv-pilier-2",
+          "semaine": 0,
+          "acteurId": "adv-pilier",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 661597,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@lectrice.du.soir",
+              "texte": "Enfin quelqu’un qui parle de sécurité sans détour.",
+              "ton": "positif",
+              "jaime": 353
+            },
+            {
+              "compte": "@etudiante_lyon2",
+              "texte": "J’attends de voir les autres candidats dans le même format.",
+              "ton": "neutre",
+              "jaime": 223
+            },
+            {
+              "compte": "@nouvelle_electrice",
+              "texte": "Les militants de Pilier distribuent des tracts partout ce week-end !",
+              "ton": "positif",
+              "jaime": 209
+            }
+          ]
+        },
+        {
+          "id": "a-1-adv-agora-0",
+          "semaine": 1,
+          "acteurId": "adv-agora",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 603220,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@kine_de_quartier",
+              "texte": "Respect pour avoir répondu à tout, même aux questions qui fâchent.",
+              "ton": "positif",
+              "jaime": 180
+            },
+            {
+              "compte": "@codeuse_nantes",
+              "texte": "Le programme tient la route, je suis convaincue.",
+              "ton": "positif",
+              "jaime": 177
+            },
+            {
+              "compte": "@prof_de_maths_77",
+              "texte": "Je réserve mon avis pour le prochain débat.",
+              "ton": "neutre",
+              "jaime": 118
+            }
+          ]
+        },
+        {
+          "id": "a-1-adv-agora-1",
+          "semaine": 1,
+          "acteurId": "adv-agora",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 565984,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@aide_soignante",
+              "texte": "Plusieurs heures et pas vu le temps passer.",
+              "ton": "positif",
+              "jaime": 150
+            },
+            {
+              "compte": "@ptit_dej_bzh",
+              "texte": "Je n’attendais rien, j’ai été agréablement surpris.",
+              "ton": "positif",
+              "jaime": 112
+            },
+            {
+              "compte": "@prof_de_maths_77",
+              "texte": "Les commentaires sont plus animés que la vidéo.",
+              "ton": "neutre",
+              "jaime": 66
+            }
+          ]
+        },
+        {
+          "id": "a-1-adv-agora-2",
+          "semaine": 1,
+          "acteurId": "adv-agora",
+          "actionId": "decryptage",
+          "formatId": "decryptage",
+          "vues": 917490,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@maman_solo_31",
+              "texte": "Enfin une gauche crédible et chiffrée.",
+              "ton": "positif",
+              "jaime": 494
+            },
+            {
+              "compte": "@ptit_dej_bzh",
+              "texte": "Pas d’avis tranché pour l’instant.",
+              "ton": "neutre",
+              "jaime": 322
+            },
+            {
+              "compte": "@kine_de_quartier",
+              "texte": "Franchement, belle surprise.",
+              "ton": "positif",
+              "jaime": 243
+            }
+          ]
+        },
+        {
+          "id": "a-1-adv-boussole-0",
+          "semaine": 1,
+          "acteurId": "adv-boussole",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 534184,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@velo.et.cafe",
+              "texte": "J’aimerais un débat contradictoire sur ce point.",
+              "ton": "neutre",
+              "jaime": 279
+            },
+            {
+              "compte": "@geek_en_pyjama",
+              "texte": "Boussole remet la valeur travail au centre, enfin.",
+              "ton": "positif",
+              "jaime": 178
+            },
+            {
+              "compte": "@paysan_du_cantal",
+              "texte": "La séquence sur ses débuts m’a scotché.",
+              "ton": "positif",
+              "jaime": 82
+            }
+          ]
+        },
+        {
+          "id": "a-1-adv-boussole-1",
+          "semaine": 1,
+          "acteurId": "adv-boussole",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 501074,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@pompier_volontaire",
+              "texte": "Bon. On attend la suite.",
+              "ton": "neutre",
+              "jaime": 182
+            },
+            {
+              "compte": "@jeune_agri_47",
+              "texte": "Le passage sur son parcours m’a vraiment touché.",
+              "ton": "positif",
+              "jaime": 165
+            },
+            {
+              "compte": "@le_vieux_prof",
+              "texte": "Les adhérents de Boussole sont au rendez-vous !",
+              "ton": "positif",
+              "jaime": 111
+            }
+          ]
+        },
+        {
+          "id": "a-1-adv-etincelle-2",
+          "semaine": 1,
+          "acteurId": "adv-etincelle",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 341855,
+          "accueil": "partage",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@mamie_connectee",
+              "texte": "Je ne votais pas pour cette personne, je réfléchis maintenant.",
+              "ton": "positif",
+              "jaime": 189
+            },
+            {
+              "compte": "@mordu_de_politique",
+              "texte": "Toujours les mêmes éléments de langage.",
+              "ton": "negatif",
+              "jaime": 171
+            },
+            {
+              "compte": "@vigneron_girondin",
+              "texte": "On verra dans les sondages de la semaine prochaine.",
+              "ton": "neutre",
+              "jaime": 37
+            }
+          ]
+        },
+        {
+          "id": "a-1-adv-pilier-1",
+          "semaine": 1,
+          "acteurId": "adv-pilier",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 708757,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@pompier_volontaire",
+              "texte": "On en parle du moment à 1 h 12 ?",
+              "ton": "neutre",
+              "jaime": 241
+            },
+            {
+              "compte": "@ancien_syndicaliste",
+              "texte": "Travail, mérite, autorité : Pilier a raison.",
+              "ton": "positif",
+              "jaime": 172
+            },
+            {
+              "compte": "@maman_solo_31",
+              "texte": "J’ai envoyé l’extrait à mon père, il a validé.",
+              "ton": "positif",
+              "jaime": 107
+            }
+          ]
+        },
+        {
+          "id": "a-1-adv-rempart-1",
+          "semaine": 1,
+          "acteurId": "adv-rempart",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 663220,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@benevole_du_resto",
+              "texte": "Je regarde par curiosité, pas par conviction.",
+              "ton": "neutre",
+              "jaime": 228
+            },
+            {
+              "compte": "@le_vieux_prof",
+              "texte": "Le moment le plus juste de la semaine.",
+              "ton": "positif",
+              "jaime": 172
+            },
+            {
+              "compte": "@ancien_syndicaliste",
+              "texte": "Solide sur le fond, détendu sur la forme.",
+              "ton": "positif",
+              "jaime": 91
+            }
+          ]
+        },
+        {
+          "id": "a-2-adv-boussole-0",
+          "semaine": 2,
+          "acteurId": "adv-boussole",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 518730,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@aide_soignante",
+              "texte": "On en redemande, de ce format.",
+              "ton": "positif",
+              "jaime": 292
+            },
+            {
+              "compte": "@lyceenne_engagee",
+              "texte": "Il faudrait un fact-check indépendant.",
+              "ton": "neutre",
+              "jaime": 173
+            },
+            {
+              "compte": "@maman_solo_31",
+              "texte": "Enfin un format où on laisse finir les phrases.",
+              "ton": "positif",
+              "jaime": 59
+            }
+          ]
+        },
+        {
+          "id": "a-3-adv-boussole-0",
+          "semaine": 3,
+          "acteurId": "adv-boussole",
+          "actionId": "decryptage",
+          "formatId": "decryptage",
+          "vues": 1028337,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@mamie_tricot",
+              "texte": "On aimerait plus de contradiction dans ce format.",
+              "ton": "neutre",
+              "jaime": 582
+            },
+            {
+              "compte": "@maman_solo_31",
+              "texte": "Clair et rapide, parfait pour comprendre.",
+              "ton": "positif",
+              "jaime": 573
+            },
+            {
+              "compte": "@retraite_actif",
+              "texte": "Fier de porter les couleurs de Boussole ce soir.",
+              "ton": "positif",
+              "jaime": 264
+            }
+          ]
+        },
+        {
+          "id": "a-3-adv-boussole-2",
+          "semaine": 3,
+          "acteurId": "adv-boussole",
+          "actionId": "live-twitch",
+          "formatId": "direct",
+          "vues": 71551,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@etudiant_en_droit",
+              "texte": "Clair, précis, sans détour. Merci.",
+              "ton": "positif",
+              "jaime": 27
+            },
+            {
+              "compte": "@mamie_connectee",
+              "texte": "Curieux de voir si ça se refait.",
+              "ton": "neutre",
+              "jaime": 22
+            },
+            {
+              "compte": "@etudiante_lyon2",
+              "texte": "Réponse cash à la question du chat, j’ai apprécié.",
+              "ton": "positif",
+              "jaime": 15
+            }
+          ]
+        },
+        {
+          "id": "a-3-adv-rempart-0",
+          "semaine": 3,
+          "acteurId": "adv-rempart",
+          "actionId": "live-twitch",
+          "formatId": "direct",
+          "vues": 66272,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@bus_de_7h12",
+              "texte": "Je suis resté jusqu’au bout du direct.",
+              "ton": "positif",
+              "jaime": 13
+            },
+            {
+              "compte": "@chauffeur_de_nuit",
+              "texte": "Intéressant de voir l’envers du décor.",
+              "ton": "neutre",
+              "jaime": 13
+            },
+            {
+              "compte": "@ancien_syndicaliste",
+              "texte": "Rempart parle des vrais problèmes des gens.",
+              "ton": "positif",
+              "jaime": 8
+            }
+          ]
+        },
+        {
+          "id": "a-5-adv-aurore-1",
+          "semaine": 5,
+          "acteurId": "adv-aurore",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 511790,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@aide_soignante",
+              "texte": "Les camarades du quartier valident à 100 %.",
+              "ton": "positif",
+              "jaime": 239
+            },
+            {
+              "compte": "@etudiant_en_droit",
+              "texte": "J’ai appris plus ici qu’en un mois de journaux télévisés.",
+              "ton": "positif",
+              "jaime": 97
+            },
+            {
+              "compte": "@bricoleur_du_dimanche",
+              "texte": "Ni enthousiaste, ni déçu.",
+              "ton": "neutre",
+              "jaime": 68
+            }
+          ]
+        },
+        {
+          "id": "a-5-adv-canopee-0",
+          "semaine": 5,
+          "acteurId": "adv-canopee",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 588610,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@retraite_actif",
+              "texte": "Pas d’accord sur tout, mais au moins on écoute.",
+              "ton": "neutre",
+              "jaime": 299
+            },
+            {
+              "compte": "@infirmiere_de_nuit",
+              "texte": "On sent quelqu’un qui a vécu, ça change des plateaux.",
+              "ton": "positif",
+              "jaime": 259
+            },
+            {
+              "compte": "@apprenti_boulanger",
+              "texte": "Les sympathisants de Canopée sont fiers ce soir.",
+              "ton": "positif",
+              "jaime": 201
+            }
+          ]
+        },
+        {
+          "id": "a-5-adv-canopee-1",
+          "semaine": 5,
+          "acteurId": "adv-canopee",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 551974,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@codeuse_nantes",
+              "texte": "Ça parle enfin de notre quotidien.",
+              "ton": "positif",
+              "jaime": 276
+            },
+            {
+              "compte": "@cafe_creme75",
+              "texte": "Les militants de Canopée sont mobilisés, ça se sent !",
+              "ton": "positif",
+              "jaime": 112
+            },
+            {
+              "compte": "@vigneron_girondin",
+              "texte": "Je regarde surtout pour comprendre les autres.",
+              "ton": "neutre",
+              "jaime": 95
+            }
+          ]
+        },
+        {
+          "id": "a-5-adv-pilier-0",
+          "semaine": 5,
+          "acteurId": "adv-pilier",
+          "actionId": "interview-longue",
+          "formatId": "interview-longue",
+          "vues": 869192,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@aide_soignante",
+              "texte": "Qui d’autre regarde ça en mangeant ?",
+              "ton": "neutre",
+              "jaime": 418
+            },
+            {
+              "compte": "@maman_solo_31",
+              "texte": "Ça mérite plus de vues que ça.",
+              "ton": "positif",
+              "jaime": 182
+            },
+            {
+              "compte": "@etudiante_lyon2",
+              "texte": "Je retiens surtout la séquence sur l’école.",
+              "ton": "positif",
+              "jaime": 142
+            }
+          ]
+        },
+        {
+          "id": "a-5-adv-pilier-1",
+          "semaine": 5,
+          "acteurId": "adv-pilier",
+          "actionId": "live-twitch",
+          "formatId": "direct",
+          "vues": 92219,
+          "accueil": "enthousiaste",
+          "incident": false,
+          "reactions": [
+            {
+              "compte": "@dev_en_freelance",
+              "texte": "Je l’envoie dans le groupe de la famille.",
+              "ton": "positif",
+              "jaime": 52
+            },
+            {
+              "compte": "@etudiant_en_droit",
+              "texte": "Respect pour la constance du discours.",
+              "ton": "positif",
+              "jaime": 31
+            },
+            {
+              "compte": "@cafe_creme75",
+              "texte": "Il faudrait un résumé pour ceux qui ont raté le direct.",
+              "ton": "neutre",
+              "jaime": 17
+            }
+          ]
+        }
+      ],
+      "passages": {
+        "joueur": {
+          "meeting": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "adv-agora": {
+          "elus-locaux": [
+            0,
+            0,
+            0
+          ],
+          "interview-longue": [
+            1,
+            1
+          ],
+          "decryptage": [
+            1
+          ],
+          "grand-meeting": [
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            5
+          ],
+          "tournee": [
+            2,
+            3,
+            5
+          ],
+          "porte-a-porte": [
+            4,
+            5
+          ]
+        },
+        "adv-aurore": {
+          "vague-video-courte": [
+            0
+          ],
+          "interview-longue": [
+            0,
+            5
+          ],
+          "elus-locaux": [
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5
+          ]
+        },
+        "adv-boussole": {
+          "elus-locaux": [
+            0,
+            0,
+            0
+          ],
+          "interview-longue": [
+            1,
+            1,
+            2
+          ],
+          "grand-meeting": [
+            1,
+            2,
+            3,
+            4,
+            4,
+            5,
+            5
+          ],
+          "porte-a-porte": [
+            2
+          ],
+          "decryptage": [
+            3
+          ],
+          "live-twitch": [
+            3
+          ],
+          "tournee": [
+            4,
+            5
+          ]
+        },
+        "adv-canopee": {
+          "live-twitch": [
+            0
+          ],
+          "interview-longue": [
+            0,
+            5,
+            5
+          ],
+          "elus-locaux": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "recrutement": [
+            1
+          ],
+          "grand-meeting": [
+            5
+          ]
+        },
+        "adv-etincelle": {
+          "interview-longue": [
+            0,
+            1
+          ],
+          "elus-locaux": [
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5
+          ]
+        },
+        "adv-pilier": {
+          "interview-longue": [
+            0,
+            0,
+            1,
+            5
+          ],
+          "decryptage": [
+            0
+          ],
+          "tournee": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "porte-a-porte": [
+            1
+          ],
+          "negocier-soutien": [
+            2,
+            5
+          ],
+          "grand-meeting": [
+            2,
+            3,
+            3,
+            4
+          ],
+          "elus-locaux": [
+            4
+          ],
+          "live-twitch": [
+            5
+          ]
+        },
+        "adv-rempart": {
+          "elus-locaux": [
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5
+          ],
+          "interview-longue": [
+            1
+          ],
+          "live-twitch": [
+            3
+          ]
+        }
+      }
+    },
+    "debats": {
+      "seances": []
+    },
+    "negociations": [
+      {
+        "figureId": "figure-ciotti",
+        "actorId": "adv-pilier",
+        "annee": 2027,
+        "semaine": 2,
+        "contrepartie": "aucune",
+        "issue": "soutien"
+      },
+      {
+        "figureId": "figure-wauquiez",
+        "actorId": "adv-pilier",
+        "annee": 2027,
+        "semaine": 5,
+        "contrepartie": "aucune",
+        "issue": "soutien"
+      }
+    ],
+    "succes": []
+  },
+  "stateHash": "bda21e940b1ef94240207cdc8450f7b2280c6eaebffa0088daa0c357773251e0"
+}

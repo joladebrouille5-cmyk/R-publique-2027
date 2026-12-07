@@ -13,6 +13,7 @@ import {
   QAG_CONTEXTS,
   QAG_THEME_CATEGORIES,
   RulesetSchema,
+  sprintWeeks,
   type Ruleset,
 } from '@r2027/shared';
 import { describe, expect, it } from 'vitest';
@@ -191,7 +192,8 @@ describe('jeu de règles presidentielle-2027', () => {
     ]);
     expect(progression.defi).toEqual({
       difficulte: 'standard',
-      format: 'court',
+      format: 'sprint',
+      formatsAnterieurs: ['court'],
       scenarioId: 'standard',
     });
     expect(progression.niveaux[0]).toMatchObject({ numero: 1, points: 0 });
@@ -1279,9 +1281,8 @@ describe('implantation par département et combos (phase 25)', () => {
 describe('mandat présidentiel approfondi (phase 25 ter)', () => {
   const qag = ruleset.parlement.qag;
 
-  it('passe au jeu de règles 24.0.0', () => {
-    expect(ruleset.version).toBe('24.0.0');
-    expect(CURRENT_RULESET_KEY).toBe('presidentielle-2027@24.0.0');
+  it('les règles du mandat restent celles de la phase 25 ter dans le jeu de règles courant', () => {
+    expect(ruleset.parlement.qag.banques.length).toBeGreaterThan(0);
   });
 
   it('au moins quatre banques de répliques QAG, aux identifiants uniques', () => {
@@ -1357,5 +1358,46 @@ describe('Teddy Riner, candidat sans parti (phase 25 ter)', () => {
       licence: 'CC BY-SA 3.0',
     });
     expect(ruleset.mediasReels.rattachements.some((r) => r.personnaliteId === riner.id)).toBe(true);
+  });
+});
+
+describe('Sprint final (phase 27)', () => {
+  it('passe au jeu de règles 25.0.0', () => {
+    expect(ruleset.version).toBe('25.0.0');
+    expect(CURRENT_RULESET_KEY).toBe('presidentielle-2027@25.0.0');
+  });
+
+  it('ouvre le sprint le lundi 15 février 2027, hypothèse, pour 11 semaines jouées', () => {
+    expect(ruleset.sprint).toMatchObject({
+      debut: '2027-02-15',
+      statut: 'hypothese',
+      semainesMax: 12,
+      decisionsFacultativesParEquipe: true,
+    });
+    expect(sprintWeeks(ruleset)).toBe(11);
+    expect(sprintWeeks(ruleset)).toBeLessThanOrEqual(ruleset.sprint.semainesMax);
+  });
+
+  it('le défi du jour se joue en Sprint final ; les défis au format court restent comptés', () => {
+    expect(ruleset.progression.defi.format).toBe('sprint');
+    expect(ruleset.progression.defi.formatsAnterieurs).toEqual(['court']);
+  });
+
+  it('refuse un début de sprint qui n’est pas un lundi, trop tardif ou trop long', () => {
+    const data = JSON.parse(JSON.stringify(ruleset)) as Record<string, unknown> & {
+      sprint: { debut: string; semainesMax: number };
+    };
+    const issues = (patch: (d: typeof data) => void) => {
+      const copy = JSON.parse(JSON.stringify(data)) as typeof data;
+      patch(copy);
+      const result = RulesetSchema.safeParse(copy);
+      return result.success ? [] : result.error.issues.map((i) => i.message);
+    };
+    expect(issues(() => undefined)).toEqual([]);
+    expect(issues((d) => (d.sprint.debut = '2027-02-16')).join()).toMatch(/doit être un lundi/);
+    expect(issues((d) => (d.sprint.debut = '2027-03-15')).join()).toMatch(
+      /clôture des présentations/,
+    );
+    expect(issues((d) => (d.sprint.semainesMax = 10)).join()).toMatch(/11 semaines jouées/);
   });
 });

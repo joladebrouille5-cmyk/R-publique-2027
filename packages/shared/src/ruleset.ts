@@ -10,6 +10,8 @@ import { RealEconomySchema } from './economie-reelle';
 import { RealLegislativesSchema } from './legislatives';
 import { RealMediaSchema } from './medias';
 import { ProgressionRulesSchema } from './progression';
+import { SprintRulesSchema, sprintWeeks } from './sprint';
+import { isoWeekday, parseIsoDate } from './dates';
 import { GovernmentFiguresSchema } from './figures';
 import { RealPollsSchema } from './sondages';
 import { RealPersonalitiesSchema } from './personalities';
@@ -1749,6 +1751,8 @@ export const RulesetSchema = z
     mediasReels: RealMediaSchema,
     /** Phase 20 : palmarès, niveaux, déblocages et défi du jour (hypothèses de jeu). */
     progression: ProgressionRulesSchema,
+    /** Phase 27 : Sprint final (départ, plafond de semaines jouées ; hypothèses de jeu). */
+    sprint: SprintRulesSchema,
     numerique: DigitalRulesSchema,
     quinquennat: QuinquennatRulesSchema,
     parlement: ParliamentRulesSchema,
@@ -2489,6 +2493,21 @@ export const RulesetSchema = z
       )
     )
       issue('Défi du jour : ses paramètres ne peuvent pas être verrouillés');
+
+    // Phase 27 : le sprint commence un lundi, avant la clôture des présentations, et tient
+    // dans son plafond de semaines jouées.
+    const sprintStart = parseIsoDate(ruleset.sprint.debut);
+    if (!sprintStart || isoWeekday(sprintStart) !== 1)
+      issue(`Sprint : le début ${ruleset.sprint.debut} doit être un lundi`);
+    const closing = ruleset.calendrier.echeances.find((e) => e.id === 'presentation-candidatures');
+    if (!closing || ruleset.sprint.debut >= closing.date)
+      issue('Sprint : le début doit précéder la clôture des présentations');
+    const weeks = sprintWeeks(ruleset);
+    if (weeks < 1 || weeks > ruleset.sprint.semainesMax)
+      issue(`Sprint : ${weeks} semaines jouées pour un plafond de ${ruleset.sprint.semainesMax}`);
+    for (const format of progression.defi.formatsAnterieurs)
+      if (format === progression.defi.format)
+        issue('Défi du jour : format antérieur identique au format courant');
 
     // Phase 20 : période électorale de l'Arcom, rattachée à une échéance et à une source.
     const periode = ruleset.medias.periodeElectorale;

@@ -52,7 +52,16 @@ export const ProgressionRulesSchema = z
     ),
     /** Défi du jour : même graine pour tous ce jour-là, paramètres imposés. */
     defi: z
-      .object({ difficulte: DifficultySchema, format: GameFormatSchema, scenarioId: Id })
+      .object({
+        difficulte: DifficultySchema,
+        format: GameFormatSchema,
+        /**
+         * Formats imposés par les versions précédentes du défi (phase 27 : le défi passe du format
+         * court au Sprint final) : les défis déjà joués restent comptés au palmarès.
+         */
+        formatsAnterieurs: z.array(GameFormatSchema).default([]),
+        scenarioId: Id,
+      })
       .strict(),
   })
   .strict();
@@ -153,7 +162,8 @@ export function isDefiGame(game: ProgressionGame, rules: ProgressionRules): bool
   return (
     DEFI_SEED_PATTERN.test(game.seed) &&
     game.state.meta.difficulty === rules.defi.difficulte &&
-    game.state.player.format === rules.defi.format &&
+    (game.state.player.format === rules.defi.format ||
+      rules.defi.formatsAnterieurs.includes(game.state.player.format)) &&
     game.state.scenario === rules.defi.scenarioId
   );
 }

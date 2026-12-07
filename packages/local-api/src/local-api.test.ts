@@ -748,7 +748,7 @@ describe('serveur local : progression (phase 20)', () => {
       (await call(api, 'POST', '/api/games', { ...body, defi: true, difficulty: 'expert' })).body,
     );
     expect(defi).toMatchObject({ seed: 'defi-2026-10-21', difficulty: 'standard' });
-    expect(defi.state.player.format).toBe('court');
+    expect(defi.state.player.format).toBe('sprint');
 
     // Une présidentielle gagnée (état du moteur, joueur déclaré vainqueur) débloque Légende.
     let state = (await newGame(api, { seed: 'local-victoire' })).state;

@@ -908,9 +908,11 @@ export type GameStateV20 = z.infer<typeof GameStateV20Schema>;
  * Format de partie (phase 20), choisi à la création : complet (campagne puis quinquennat et
  * cycles suivants) ou court (la partie s'arrête au soir de l'élection présidentielle).
  */
-export const GAME_FORMATS = ['complet', 'court'] as const;
+export const GAME_FORMATS = ['complet', 'court', 'sprint'] as const;
 export const GameFormatSchema = z.enum(GAME_FORMATS);
 export type GameFormat = z.infer<typeof GameFormatSchema>;
+/** Formats des sauvegardes 21 à 26, figés (le Sprint final arrive au format 27, phase 27). */
+const GameFormatV21Schema = z.enum(['complet', 'court']);
 
 /**
  * État au format 21 (phase 20) : en plus du format 20, le format de la partie
@@ -921,7 +923,7 @@ export const GameStateV21Schema = GameStateV20Schema.extend({
     difficulty: DifficultySchema,
     saveSchemaVersion: z.literal(21),
   }).strict(),
-  player: PlayerSchema.extend({ format: GameFormatSchema }).strict(),
+  player: PlayerSchema.extend({ format: GameFormatV21Schema }).strict(),
 }).strict();
 export type GameStateV21 = z.infer<typeof GameStateV21Schema>;
 
@@ -1045,7 +1047,7 @@ export const GameStateV24Schema = GameStateV23Schema.extend({
     difficulty: DifficultySchema,
     saveSchemaVersion: z.literal(24),
   }).strict(),
-  player: PlayerSchema.extend({ format: GameFormatSchema, depart: DepartSchema }).strict(),
+  player: PlayerSchema.extend({ format: GameFormatV21Schema, depart: DepartSchema }).strict(),
   socle: SocleSchema.nullable(),
 }).strict();
 export type GameStateV24 = z.infer<typeof GameStateV24Schema>;
@@ -1073,13 +1075,27 @@ export type GameStateV25 = z.infer<typeof GameStateV25Schema>;
  * État de partie, format 26 (phase 25 ter) : propositions et contexte des décisions (Matignon,
  * questions au gouvernement), journal de mandat des décisions ministérielles et de leur suivi.
  */
-export const GameStateSchema = GameStateV25Schema.extend({
+export const GameStateV26Schema = GameStateV25Schema.extend({
   meta: MetaV1Schema.extend({
     difficulty: DifficultySchema,
     saveSchemaVersion: z.literal(26),
   }).strict(),
   pendingDecisions: z.array(PendingDecisionSchema),
   quinquennat: QuinquennatSchema.nullable(),
+}).strict();
+export type GameStateV26 = z.infer<typeof GameStateV26Schema>;
+
+/**
+ * État de partie, format 27 (phase 27) : le format « Sprint final » (`player.format`), départ
+ * au 15 février 2027 après une pré-campagne menée par l'équipe du joueur. Toute évolution exige
+ * un nouveau numéro de format et une migration (packages/save-engine).
+ */
+export const GameStateSchema = GameStateV26Schema.extend({
+  meta: MetaV1Schema.extend({
+    difficulty: DifficultySchema,
+    saveSchemaVersion: z.literal(27),
+  }).strict(),
+  player: PlayerSchema.extend({ format: GameFormatSchema, depart: DepartSchema }).strict(),
 }).strict();
 export type GameState = z.infer<typeof GameStateSchema>;
 

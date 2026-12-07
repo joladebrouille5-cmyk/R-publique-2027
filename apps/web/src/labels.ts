@@ -52,6 +52,7 @@ export const POSITION_METHOD_LABELS: Record<PositionMethod, string> = {
 export const FORMAT_LABELS: Record<GameFormat, string> = {
   complet: 'Complet',
   court: 'Court',
+  sprint: 'Sprint final',
 };
 
 export const DIFFICULTY_LABELS: Record<Difficulty, string> = {

@@ -41,6 +41,7 @@ import {
   GameStateV23Schema,
   GameStateV24Schema,
   GameStateV25Schema,
+  GameStateV26Schema,
   addDays,
   DIGITAL_HISTORY_WEEKS,
   daysFromCivil,
@@ -75,6 +76,7 @@ import {
   type GameStateV23,
   type GameStateV24,
   type GameStateV25,
+  type GameStateV26,
   type GameStateV17,
 } from '@r2027/shared';
 import { z } from 'zod';
@@ -129,7 +131,8 @@ const SCHEMAS: Record<number, z.ZodType> = {
   23: GameStateV23Schema,
   24: GameStateV24Schema,
   25: GameStateV25Schema,
-  26: GameStateSchema,
+  26: GameStateV26Schema,
+  27: GameStateSchema,
 };
 
 /** Jeux de règles des parties aux formats 2 (phase 2) et 3 (phase 3). */
@@ -887,7 +890,7 @@ function migrateV24ToV25(v24: GameStateV24): GameStateV25 {
  * (les urgences déjà tranchées n'ont pas de suivi) ; une décision en attente garde ses options,
  * sans propositions ciblées ni contexte (champs facultatifs).
  */
-function migrateV25ToV26(v25: GameStateV25): GameState {
+function migrateV25ToV26(v25: GameStateV25): GameStateV26 {
   return {
     ...v25,
     meta: {
@@ -897,6 +900,22 @@ function migrateV25ToV26(v25: GameStateV25): GameState {
       saveSchemaVersion: 26,
     },
     quinquennat: v25.quinquennat ? { ...v25.quinquennat, suivisDecisions: [] } : null,
+  };
+}
+
+/**
+ * Format 26 → 27 (phase 27) : le format « Sprint final » s'ajoute aux formats complet et court ;
+ * aucune partie existante ne change de format.
+ */
+function migrateV26ToV27(v26: GameStateV26): GameState {
+  return {
+    ...v26,
+    meta: {
+      ...v26.meta,
+      engineVersion: ENGINE_VERSION,
+      rulesetVersion: CURRENT_RULESET_KEY,
+      saveSchemaVersion: 27,
+    },
   };
 }
 
@@ -926,6 +945,7 @@ const MIGRATIONS: Record<number, (state: never) => unknown> = {
   23: migrateV23ToV24,
   24: migrateV24ToV25,
   25: migrateV25ToV26,
+  26: migrateV26ToV27,
 };
 
 export type LoadedState = { state: GameState; stateHash: string; migratedFrom: number | null };

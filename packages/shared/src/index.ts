@@ -38,3 +38,4 @@ export * from './succession';
 export * from './implantation';
 export * from './programme-suggere';
 export * from './sondages';
+export * from './sprint';

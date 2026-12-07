@@ -90,7 +90,7 @@ describe('progression (phase 20)', () => {
       date: '2026-11-03',
       graine: 'defi-2026-11-03',
       difficulte: 'standard',
-      format: 'court',
+      format: 'sprint',
       tentatives: 0,
       meilleurScore: null,
     });
@@ -135,7 +135,7 @@ describe('progression (phase 20)', () => {
     const game = GameDetailSchema.parse(response.json());
     expect(game.seed).toBe('defi-2026-11-03');
     expect(game.difficulty).toBe('standard');
-    expect(game.state.player.format).toBe('court');
+    expect(game.state.player.format).toBe('sprint');
     expect(game.state.scenario).toBe('standard');
     expect((await progression(client)).defi.tentatives).toBe(1);
     // Graine et date de départ ne se choisissent pas ; un observateur ne relève pas le défi.

@@ -37,6 +37,7 @@ import V19 from './fixtures/v19-phase-17.json' with { type: 'json' };
 import V20 from './fixtures/v20-phase-19.json' with { type: 'json' };
 import V21 from './fixtures/v21-phase-20.json' with { type: 'json' };
 import V22 from './fixtures/v22-phase-22.json' with { type: 'json' };
+import V26 from './fixtures/v26-phase-26.json' with { type: 'json' };
 import { loadStoredState, MIGRATED_CANDIDATE, SaveFormatError, upgradeState } from './versions';
 
 const ruleset = getRuleset(CURRENT_RULESET_KEY);
@@ -1254,7 +1255,7 @@ describe('migrations de sauvegarde', () => {
       engineVersion: ENGINE_VERSION,
       rulesetVersion: CURRENT_RULESET_KEY,
     });
-    expect(SAVE_SCHEMA_VERSION).toBe(26);
+    expect(SAVE_SCHEMA_VERSION).toBe(27);
     expect(stateHash).toBe(hashState(state));
     expect(stateHash).not.toBe(V22.stateHash);
     const { meta: _meta, succession, socle, player, ...rest } = withoutPhase25(state);
@@ -1365,6 +1366,35 @@ describe('migrations de sauvegarde', () => {
       expect(presidence.implantation[PLAYER_ACTOR_ID]![code]).toBe(
         reel.implantation.includes(departements[code]!.region) ? 30 : 0,
       );
+  });
+
+  it('passe au format 27 sans rien changer : une partie au format court le reste (format 26)', () => {
+    const { state, migratedFrom, stateHash } = loadStoredState(V26.state, V26.stateHash, 26);
+    expect(migratedFrom).toBe(26);
+    expect(state.meta).toMatchObject({
+      week: 6,
+      saveSchemaVersion: 27,
+      engineVersion: ENGINE_VERSION,
+      rulesetVersion: CURRENT_RULESET_KEY,
+    });
+    expect(stateHash).toBe(hashState(state));
+    const { meta: _meta, ...rest } = state;
+    const { meta: _m, ...restBefore } = V26.state;
+    expect(rest).toEqual(restBefore);
+    expect(state.player.format).toBe('court');
+    // La campagne continue avec le jeu de règles courant, de façon déterministe.
+    const play = () =>
+      advanceWeek(state, { actions: [{ actionId: 'meeting' }], decisions: [] }, { ruleset }).state;
+    const later = play();
+    expect(later.meta.week).toBe(7);
+    expect(GameStateSchema.parse(later)).toEqual(later);
+    expect(play()).toEqual(later);
+  });
+
+  it('refuse un format « sprint » dans une sauvegarde antérieure au format 27', () => {
+    const altered = JSON.parse(JSON.stringify(V26.state)) as typeof V26.state;
+    (altered.player as { format: string }).format = 'sprint';
+    expect(errorCode(() => upgradeState(altered, 26))).toBe('etat_invalide');
   });
 
   it('refuse un état qui cite une personnalité absente du vivier courant', () => {

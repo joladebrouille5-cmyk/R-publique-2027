@@ -1,5 +1,5 @@
 /** Version du moteur, enregistrée dans chaque partie et chaque sauvegarde (§11). */
-export const ENGINE_VERSION = '0.26.0';
+export const ENGINE_VERSION = '0.27.0';
 
 /**
  * Version du format de `GameState` ; toute évolution s'accompagne d'une migration
@@ -26,6 +26,6 @@ export const ENGINE_VERSION = '0.26.0';
  * (jeu de règles 22 : départ « Sondages actuels », socle électoral, rééquilibrage) ; 25 : phase 25
  * (jeu de règles 23 : implantation par département, combos, score projeté par département) ; 26 : phase 25 ter
  * (jeu de règles 24 : propositions pour Matignon, banques de répliques QAG, suivi des décisions
- * ministérielles).
+ * ministérielles) ; 27 : phase 27 (jeu de règles 25 : format « Sprint final »).
  */
-export const SAVE_SCHEMA_VERSION = 26;
+export const SAVE_SCHEMA_VERSION = 27;
