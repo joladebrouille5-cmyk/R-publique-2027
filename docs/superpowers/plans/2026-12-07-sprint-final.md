@@ -12,7 +12,7 @@
 
 ## Contraintes globales
 
-- Jeu de règles **25.0.0** (`CURRENT_RULESET_KEY = 'presidentielle-2027@25.0.0'`), section `sprint` : `debut "2027-02-15"`, `statut "hypothese"`, `semainesMax 12`, `decisionsFacultativesParEquipe true` ; `progression.defi.format = "sprint"`.
+- Jeu de règles **25.0.0** (`CURRENT_RULESET_KEY = 'presidentielle-2027@25.0.0'`), section `sprint` : `debut "2027-02-15"`, `statut "hypothese"`, `semainesMax 12` ; `progression.defi.format = "sprint"`.
 - Format de sauvegarde **27**, moteur **0.27.0**, application **1.22.0** (`versionCode 24`).
 - Moteur pur et déterministe ; même empreinte API ⇄ moteur local.
 - Refus : `startDate` avec `format: 'sprint'` ⇒ 422 `date_imposee` (API et moteur local).
@@ -41,7 +41,7 @@
 
 **Interfaces produites :**
 - `GAME_FORMATS = ['complet', 'court', 'sprint'] as const`
-- `Ruleset['sprint']: { debut: string; statut: 'hypothese'; regle: string; semainesMax: number; decisionsFacultativesParEquipe: boolean }`
+- `Ruleset['sprint']: { debut: string; statut: 'hypothese'; regle: string; semainesMax: number }`
 - `sprintWeeks(ruleset: Ruleset): number` (dans `@r2027/shared`) : nombre de semaines jouées de `sprint.debut` au second tour du cycle 2027 inclus.
 
 - [ ] Étape 1 : générer la fixture `v26-phase-26.json` avec le moteur actuel (script jetable dans le bloc-notes, non commité) et l'ajouter.
@@ -92,12 +92,12 @@ Règles de `simulatePrecampaign` : refuse (EngineInputError `sprint_hors_cycle`)
 
 **Fichiers :**
 - Modifier : `apps/web/src/screens/NewGame.tsx` (format « Sprint final — 10 à 15 minutes » en premier, champ de date masqué en sprint), `apps/web/src/screens/Home.tsx` (bouton « Sprint rapide » : ouvre l'assistant directement à l'étape du candidat avec le format sprint), `apps/web/src/labels.ts` (`FORMAT_LABELS.sprint`)
-- Modifier : `apps/web/src/screens/Plateau.tsx` (en sprint : pas d'ouverture automatique des décisions facultatives, ligne « Votre équipe a tranché : … (modifier) » ; `TopBar` « Semaine n / N » avec `sprintWeeks`), `apps/web/src/plateau/Verdict.tsx` (prop `rapide` : une seule animation, détail en tiroir, pas d'étape de 520 ms par tuile)
+- Modifier : `apps/web/src/screens/Plateau.tsx` (en sprint : `TopBar` « Semaine n / N » avec `sprintWeeks`), `apps/web/src/plateau/Verdict.tsx` (prop `rapide` : une seule animation, détail en tiroir, pas d'étape de 520 ms par tuile)
 - Créer : `apps/web/src/plateau/PrecampaignCard.tsx` (résumé de la pré-campagne en première semaine, mention « simulation »), `apps/web/src/plateau/SprintEnd.tsx` (fin de partie : élu, part des voix, rang, gain de niveau, succès, « Rejouer un sprint » = même candidat, mêmes choix, nouvelle graine ; « Nouvelle partie »)
 - Modifier : `apps/web/src/screens/Journal.tsx` (rendu de `precampagne_simulee`), réglage « rythme rapide » dans Paramètres (zustand persistant, par défaut actif en sprint)
 - Tests : `apps/web/src/screens/sprint.test.tsx` (états fabriqués avec le vrai moteur)
 
-- [ ] Étape 1 : tests qui échouent — l'étape « Le format » liste « Sprint final » en premier et masque la date ; plateau sprint : « Semaine 1 / 11 », carte de pré-campagne avec « simulation », aucune décision facultative ouverte d'office, ligne de l'équipe présente ; verdict rapide : texte final rendu sans attendre de minuterie ; fin de partie sprint : « Rejouer un sprint » envoie une création avec les mêmes choix et sans graine.
+- [ ] Étape 1 : tests qui échouent — l'étape « Le format » liste « Sprint final » en premier et masque la date ; plateau sprint : « Semaine 1 / 11 », carte de pré-campagne avec « simulation » ; verdict rapide : texte final rendu sans attendre de minuterie ; fin de partie sprint : « Rejouer un sprint » envoie une création avec les mêmes choix et sans graine.
 - [ ] Étape 2 : implémenter.
 - [ ] Étape 3 : `pnpm vitest run apps/web` vert ; `pnpm lint` et `pnpm typecheck`.
 - [ ] Étape 4 : commit « Phase 27 : interface du Sprint final ».

@@ -1372,7 +1372,6 @@ describe('Sprint final (phase 27)', () => {
       debut: '2027-02-15',
       statut: 'hypothese',
       semainesMax: 12,
-      decisionsFacultativesParEquipe: true,
     });
     expect(sprintWeeks(ruleset)).toBe(11);
     expect(sprintWeeks(ruleset)).toBeLessThanOrEqual(ruleset.sprint.semainesMax);

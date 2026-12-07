@@ -192,6 +192,7 @@ export const JOURNAL_TYPE_LABELS: Record<string, string> = {
   sauvegarde_creee: 'Sauvegarde manuelle',
   sauvegarde_restauree: 'Sauvegarde restaurée',
   migration_de_sauvegarde: 'Migration du format de sauvegarde',
+  precampagne_simulee: 'Pré-campagne simulée (Sprint final)',
 };
 
 // --- Élection (phase 3) ---

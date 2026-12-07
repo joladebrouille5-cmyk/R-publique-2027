@@ -1,6 +1,6 @@
 import { SceneDrapeau } from '../scenes3d/scenes';
 import { candidateName, type GameSummary, type Ruleset } from '@r2027/shared';
-import { ChevronRight, Plus } from 'lucide-react';
+import { ChevronRight, Plus, Zap } from 'lucide-react';
 import { Link } from 'react-router';
 import { useCurrentRuleset, useGame, useGames, useRuleset } from '../api/hooks';
 import { Affiche } from '../components/Affiche';
@@ -200,10 +200,19 @@ export function Home() {
           </div>
           <div className="mt-8 space-y-3 lg:mt-0">
             {latest && <Reprendre summary={latest} />}
+            {/* Phase 27 : la présidentielle en 10 à 15 minutes, d'un geste. */}
             <Link
-              to="/nouvelle-partie"
+              to="/nouvelle-partie?format=sprint"
               className={`${latest ? boutonCraie : buttonPrestige} w-full`}
+              aria-describedby="aide-sprint"
             >
+              <Zap aria-hidden="true" className="size-5" />
+              Sprint rapide
+            </Link>
+            <p id="aide-sprint" className="-mt-1 text-center text-xs text-craie-2">
+              Une présidentielle en 10 à 15 minutes, du 15 février au second tour.
+            </p>
+            <Link to="/nouvelle-partie" className={`${boutonCraie} w-full`}>
               <Plus aria-hidden="true" className="size-5" />
               Nouvelle partie
             </Link>

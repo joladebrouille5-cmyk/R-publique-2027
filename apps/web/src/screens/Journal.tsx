@@ -18,6 +18,8 @@ function describe(type: string, details: Record<string, unknown>): string {
       return `Depuis « ${String(details.originalName)} »`;
     case 'partie_creee':
       return `Graine ${String(details.seed)}, départ le ${formatGameDate(String(details.startDate))}`;
+    case 'precampagne_simulee':
+      return `${String(details.semaines)} semaines menées par votre équipe, ${String(details.actions)} actions`;
     default:
       return '';
   }

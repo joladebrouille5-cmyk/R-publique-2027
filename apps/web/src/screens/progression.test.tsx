@@ -97,7 +97,7 @@ describe('palmarès et défi du jour (phase 20)', () => {
     expect(screen.getByText('Étape 4 sur 4')).toBeInTheDocument();
     expect(screen.queryByRole('group', { name: 'Difficulté' })).toBeNull();
     expect(screen.getByRole('complementary', { name: 'Récapitulatif' })).toHaveTextContent(
-      'FormatCourt',
+      'FormatSprint final',
     );
     await user.click(screen.getByRole('button', { name: 'Relever le défi' }));
     await waitFor(() => expect(calls.some((c) => c.method === 'POST')).toBe(true));

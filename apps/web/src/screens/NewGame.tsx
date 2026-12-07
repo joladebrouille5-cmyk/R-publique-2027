@@ -17,6 +17,7 @@ import {
   Hourglass,
   PenLine,
   ScrollText,
+  Zap,
   type LucideIcon,
 } from 'lucide-react';
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
@@ -105,6 +106,12 @@ const DEPARTS: { value: Depart; description: string }[] = [
 ];
 
 const FORMATS: { value: GameFormat; description: string; icon: LucideIcon }[] = [
+  {
+    value: 'sprint',
+    description:
+      '10 à 15 minutes : votre équipe a mené la pré-campagne, vous prenez la main pour la dernière ligne droite, une dizaine de semaines jusqu’au soir du second tour.',
+    icon: Zap,
+  },
   {
     value: 'complet',
     description:
@@ -260,7 +267,11 @@ export function NewGame() {
   const [name, setName] = useState('');
   const [mode, setMode] = useState<GameMode>('candidat_personnalise');
   const [difficulty, setDifficulty] = useState<Difficulty>('standard');
-  const [format, setFormat] = useState<GameFormat>('complet');
+  // Phase 27 : « Sprint rapide » de l'écran-titre (`?format=sprint`).
+  const [format, setFormat] = useState<GameFormat>(
+    searchParams.get('format') === 'sprint' ? 'sprint' : 'complet',
+  );
+  const sprint = format === 'sprint';
   const [startDate, setStartDate] = useState(DEFAULT_START_DATE);
   const [seed, setSeed] = useState('');
   const [candidate, setCandidate] = useState<CandidateDraft>(EMPTY_CANDIDATE);
@@ -341,7 +352,8 @@ export function NewGame() {
           ? { defi: true }
           : {
               difficulty,
-              startDate,
+              // Sprint final : la date est celle du jeu de règles, refusée si elle est envoyée.
+              ...(sprint ? {} : { startDate }),
               scenarioId: scenario,
               format,
               ...(seed.trim() ? { seed: seed.trim() } : {}),
@@ -384,7 +396,16 @@ export function NewGame() {
         ['Difficulté', DIFFICULTY_LABELS[difficulty]],
         ['Scénario', scenarioLabel(scenario)],
         ['Format', FORMAT_LABELS[format]],
-        ['Départ', validDate(startDate) ? formatGameDate(startDate) : 'date à préciser'],
+        [
+          'Départ',
+          sprint
+            ? ruleset.data
+              ? `${formatGameDate(ruleset.data.sprint.debut)}, après la pré-campagne de votre équipe`
+              : 'début du sprint'
+            : validDate(startDate)
+              ? formatGameDate(startDate)
+              : 'date à préciser',
+        ],
       ];
 
   return (
@@ -508,24 +529,26 @@ export function NewGame() {
                         Laissé vide : « {suggestedName} ».
                       </p>
                     </div>
-                    <div className="space-y-1">
-                      <label htmlFor="depart" className={label}>
-                        Date de départ
-                      </label>
-                      <input
-                        id="depart"
-                        type="date"
-                        className={input}
-                        value={startDate}
-                        min={START_DATE_MIN}
-                        max={START_DATE_MAX}
-                        onChange={(event) => setStartDate(event.target.value)}
-                        aria-describedby="aide-depart"
-                      />
-                      <p id="aide-depart" className="text-xs text-encre-2">
-                        Un lundi de l’automne 2026 (le temps avance par semaines).
-                      </p>
-                    </div>
+                    {!sprint && (
+                      <div className="space-y-1">
+                        <label htmlFor="depart" className={label}>
+                          Date de départ
+                        </label>
+                        <input
+                          id="depart"
+                          type="date"
+                          className={input}
+                          value={startDate}
+                          min={START_DATE_MIN}
+                          max={START_DATE_MAX}
+                          onChange={(event) => setStartDate(event.target.value)}
+                          aria-describedby="aide-depart"
+                        />
+                        <p id="aide-depart" className="text-xs text-encre-2">
+                          Un lundi de l’automne 2026 (le temps avance par semaines).
+                        </p>
+                      </div>
+                    )}
                     <div className="space-y-1">
                       <label htmlFor="graine" className={label}>
                         Graine (facultative)

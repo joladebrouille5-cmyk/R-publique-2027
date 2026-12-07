@@ -11,7 +11,7 @@ Aujourd'hui, la partie la plus courte (format « court », départ au plus tard 
 1. Un nouveau format de partie **« Sprint final »**, à côté de « complet » et « court ».
 2. La partie s'ouvre à la **mi-février 2027**, en pleine accélération de la campagne : au plus **12 semaines jouées** jusqu'au soir du second tour.
 3. Les semaines de septembre à la date du sprint sont **simulées à la création** par le moteur, le candidat du joueur étant piloté par son équipe (même planificateur et mêmes règles que les adversaires) : le joueur arrive avec des sondages, une implantation, des parrainages et un compte déjà engagés, issus du jeu et non inventés.
-4. Un **rythme rapide** propre au sprint : verdict condensé, scènes 3D et soirée électorale en version courte, décisions facultatives tranchées par l'équipe (option par défaut) sauf si le joueur veut la main.
+4. Un **rythme rapide** propre au sprint : verdict condensé, scènes 3D et soirée électorale en version courte. (Révision à l'implémentation : les seules décisions facultatives du jeu, les questions au gouvernement, n'existent qu'après l'élection ; un sprint n'en rencontre aucune, la délégation à l'équipe a donc été retirée. Les décisions d'un sprint — imprévus, consignes, rendez-vous d'élus — restent au joueur : environ 0,4 par semaine.)
 5. Une **fin qui relance** : écran de fin avec note, rang, score (part des voix au premier tour) et bouton « Rejouer un sprint » (nouvelle graine, mêmes choix) ; palmarès et niveau de joueur alimentés comme aujourd'hui.
 6. Le **défi du jour** se joue en Sprint final.
 
@@ -53,8 +53,7 @@ Aujourd'hui, la partie la plus courte (format « court », départ au plus tard 
   "debut": "2027-02-15",
   "statut": "hypothese",
   "regle": "Lundi de la neuvième semaine avant le premier tour : après l'ouverture supposée des présentations, avant leur clôture (12 mars) et le grand débat (24 mars).",
-  "semainesMax": 12,
-  "decisionsFacultativesParEquipe": true
+  "semainesMax": 12
 }
 ```
 
@@ -81,7 +80,7 @@ Aucune route nouvelle : `POST /api/games` accepte `format: "sprint"` ; `startDat
 ### Interface — rythme rapide
 
 - Création : le format « Sprint final — 10 à 15 min » est proposé **en premier** à l'étape « Le format », avec l'écran-titre qui propose « Sprint rapide » en un geste (candidat personnalisé ou personnalité au choix, valeurs par défaut pour le reste).
-- Pendant la partie (réglage automatique en sprint, modifiable dans Paramètres) : verdict condensé (une seule animation, détail en tiroir), scènes 3D en version courte (sautées après 3 s ou au toucher), soirée électorale au rythme le plus rapide, pop-ups des décisions facultatives remplacées par une ligne « Votre équipe a tranché : … (modifier) » tant que la semaine n'est pas jouée.
+- Pendant la partie (réglage automatique en sprint, modifiable dans Paramètres) : verdict condensé (une seule animation, détail en tiroir), scènes 3D en version courte (sautées après 3 s ou au toucher), soirée électorale au rythme le plus rapide.
 - Compte à rebours du sprint dans le bandeau du plateau : « Semaine 3 / 11 ».
 - Fin de partie : écran de fin (résultat, part des voix, rang, gain de niveau, succès débloqués) et bouton « Rejouer un sprint ».
 

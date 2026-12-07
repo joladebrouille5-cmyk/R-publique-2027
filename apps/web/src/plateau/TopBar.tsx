@@ -29,6 +29,7 @@ export function TopBar({
   actor,
   hoursLeft,
   menu,
+  sprint = null,
 }: {
   state: GameState;
   ruleset: Ruleset;
@@ -36,6 +37,8 @@ export function TopBar({
   hoursLeft: number;
   /** Bouton de la boîte de jeu, en haut à droite. */
   menu: ReactNode;
+  /** Sprint final (phase 27) : semaine du sprint et nombre de semaines jouées. */
+  sprint?: { numero: number; total: number } | null;
 }) {
   const [open, setOpen] = useState(false);
   const date = state.meta.date;
@@ -56,8 +59,16 @@ export function TopBar({
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <p className="font-display text-[1.9rem] leading-none font-extrabold text-craie">
-            Semaine {state.meta.week}
+            {sprint ? (
+              <>
+                Semaine {sprint.numero}
+                <span className="text-craie-2"> / {sprint.total}</span>
+              </>
+            ) : (
+              <>Semaine {state.meta.week}</>
+            )}
           </p>
+          {sprint && <p className="text-xs font-bold text-or">Sprint final</p>}
           {next && (
             <p className="mt-1 text-sm font-semibold text-craie-2">
               J−{daysBetween(date, next.date)} avant le {deadlineLabel(next.libelle)}

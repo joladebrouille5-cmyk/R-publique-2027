@@ -257,6 +257,7 @@ export function Verdict({
   eventFamily = () => null,
   achievement = () => null,
   shapes = null,
+  rapide = false,
   onDone,
 }: {
   report: WeeklyReport;
@@ -269,6 +270,8 @@ export function Verdict({
   achievement?: (id: string) => { libelle: string; description: string } | null;
   /** Formes des départements (la carte du verdict) ; sans elles, pas de carte. */
   shapes?: readonly BoardShape[] | null;
+  /** Rythme rapide (Sprint final, phase 27) : tout le verdict d'un coup, sans cartes retournées une à une. */
+  rapide?: boolean;
   onDone: () => void;
 }) {
   const onClose = onDone;
@@ -316,7 +319,7 @@ export function Verdict({
     .filter((c) => c.actorId === playerId)
     .filter((c) => implantationTier(c.before).id !== implantationTier(c.after).id);
   const total = cards.length + 4;
-  const [step, setStep] = useState(() => (prefersReducedMotion() ? total : 0));
+  const [step, setStep] = useState(() => (rapide || prefersReducedMotion() ? total : 0));
   const comboPlayed = useRef(false);
   useEffect(() => {
     if (step >= total) return;

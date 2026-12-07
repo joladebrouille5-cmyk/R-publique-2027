@@ -11496,7 +11496,6 @@
     "debut": "2027-02-15",
     "statut": "hypothese",
     "regle": "Hypothèse du jeu : lundi de la neuvième semaine avant le premier tour, avant la clôture des présentations (12 mars 2027) et le grand débat ; la campagne de septembre à cette date est simulée par le moteur, le candidat du joueur y étant mené par son équipe avec les règles des adversaires.",
-    "semainesMax": 12,
-    "decisionsFacultativesParEquipe": true
+    "semainesMax": 12
   }
 }

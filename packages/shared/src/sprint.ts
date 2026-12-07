@@ -13,8 +13,6 @@ export const SprintRulesSchema = z
     regle: z.string().min(1),
     /** Semaines jouées au plus, du début du sprint au soir du second tour. */
     semainesMax: z.number().int().min(1).max(30),
-    /** Les décisions facultatives sont tranchées par l'équipe (option par défaut) à l'écran. */
-    decisionsFacultativesParEquipe: z.boolean(),
   })
   .strict();
 export type SprintRules = z.infer<typeof SprintRulesSchema>;

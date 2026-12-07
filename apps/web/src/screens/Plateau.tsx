@@ -33,6 +33,9 @@ import { boardShapes } from '../plateau/geometry';
 import { Hand, type HandCard } from '../plateau/Hand';
 import { departmentName, READINGS, type Reading } from '../plateau/readings';
 import { TopBar } from '../plateau/TopBar';
+import { PrecampaignCard } from '../plateau/PrecampaignCard';
+import { SprintEnd } from '../plateau/SprintEnd';
+import { sprintCounter } from '../plateau/sprint';
 import { useWeek } from '../plateau/useWeek';
 import {
   effectLines,
@@ -118,6 +121,9 @@ export function Plateau() {
   const [spotlightId, setSpotlightId] = useState<string | null>(null);
   const [dismissed, setDismissed] = useState<ReadonlySet<string>>(new Set());
   const [fastWeeks, setFastWeeks] = useState(13);
+  // Sprint final (phase 27) : rythme rapide et résumé de la pré-campagne en première semaine.
+  const sprintMode = state.player.format === 'sprint';
+  const [precampagneVue, setPrecampagneVue] = useState(false);
   const [hovered, setHovered] = useState<string | null>(null);
   const [flash, setFlash] = useState<{ code: string; content: ReactNode; id: number } | null>(null);
   const [burst, setBurst] = useState<{
@@ -346,6 +352,7 @@ export function Plateau() {
   const pendingCount = week.observer
     ? 0
     : state.pendingDecisions.filter((d) => !answers[d.id] && !isOptionalDecision(d)).length;
+  const counter = data ? sprintCounter(state, data) : null;
 
   const regionName = (code: string) =>
     manifest.data?.regions.find((r) => r.code === code)?.nom ?? code;
@@ -507,7 +514,7 @@ export function Plateau() {
                 : 'Salle à moitié vide'
           }${meeting.meeting.gain > 0 ? ` : +${meeting.meeting.gain} d’implantation` : ' : sans effet sur votre implantation'}.`}
           note="Mise en scène : la foule suit votre implantation, vos militants et le résultat du meeting ; aucune jauge réelle."
-          dureeMs={8000}
+          dureeMs={sprintMode ? 3000 : 8000}
           onFin={() => setMeetingVu(week.debrief!.week)}
         >
           <SceneMeeting
@@ -528,6 +535,7 @@ export function Plateau() {
           achievement={(id) => data?.succes.liste.find((a) => a.id === id) ?? null}
           ruleset={data}
           shapes={shapes}
+          rapide={sprintMode}
           onDone={() => week.setDebrief(null)}
         />
       )}
@@ -559,6 +567,7 @@ export function Plateau() {
               ruleset={data}
               actor={actor}
               hoursLeft={remaining?.time ?? 0}
+              sprint={counter}
               menu={
                 <span className="flex gap-2">
                   <button
@@ -578,11 +587,18 @@ export function Plateau() {
             />
           )}
 
-          {week.blocked && (
-            <p role="alert" className="rounded-2xl bg-carton px-3 py-2 text-sm text-encre-carton">
-              {state.calendar.blockedMessage ??
-                'La partie ne peut pas avancer davantage pour l’instant.'}
-            </p>
+          {sprintMode && state.calendar.blockedBy === 'fin-de-partie' ? (
+            <SprintEnd game={game} />
+          ) : (
+            week.blocked && (
+              <p role="alert" className="rounded-2xl bg-carton px-3 py-2 text-sm text-encre-carton">
+                {state.calendar.blockedMessage ??
+                  'La partie ne peut pas avancer davantage pour l’instant.'}
+              </p>
+            )
+          )}
+          {sprintMode && counter?.numero === 1 && !precampagneVue && !week.debrief && (
+            <PrecampaignCard gameId={game.id} onClose={() => setPrecampagneVue(true)} />
           )}
           {week.debateDue && (
             <p className="rounded-2xl bg-or px-3 py-2 text-sm font-semibold text-sur-or shadow-pion">
